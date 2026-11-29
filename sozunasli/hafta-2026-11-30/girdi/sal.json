@@ -1,0 +1,107 @@
+{
+ "id": "sal",
+ "no": "018",
+ "kelime": "portakal",
+ "tur": "isim · turunçgil meyvesi<style>.word{font-size:200px;letter-spacing:-3px}</style>",
+ "eski": "Portogallo",
+ "dil1": "YER ADI",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kış sofralarının meyvesi, adını bir ülkeden alıyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "sal_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Portekiz'den",
+   "metin": "Kelime, ülke adı <em>Portekiz</em>'den (İtalyanca <em>Portogallo</em>) türedi.",
+   "not": "Türkçedeki ilk kaydında “Portekiz turuncu” diye geçiyor."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_3",
+   "etiket": "YOLCULUK",
+   "sayfa": "3 / 5",
+   "baslik": "Çin'den Avrupa'ya",
+   "metin": "Tatlı portakalı 16. yüzyılda Avrupa'ya <em>Portekizli tüccarlar</em> getirdi.",
+   "not": "Meyve, onu getirenlerin adını aldı."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Komşularda da Portekiz",
+   "metin": "Yunanca <em>portokáli</em>, Arapça <em>burtuqāl</em>, Farsça <em>porteghāl</em>.",
+   "not": "Hepsinde aynı ülkenin adı var."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, bir ülkeden",
+   "metin": "<em>Portakal</em>, kelimesi kelimesine “Portekiz meyvesi”.",
+   "not": "Sofranızdaki hangi meyveyi merak ediyorsunuz?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Kaşkol</i> aslında ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Boynu saklayan"
+    ],
+    [
+     "B",
+     "Sıcak yün"
+    ],
+    [
+     "C",
+     "Kış atkısı"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "kaşkol"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_aksam",
+   "etiket": "GÖÇMEN KELİMELER",
+   "sayfa": "",
+   "baslik": "Türkçeden dünyaya",
+   "metin": "<em>kara taş</em> ⟶ <i>karandaş</i> (Rusça)<br><em>alma</em> ⟶ <i>alma</i> (Macarca)<br><em>kaşık</em> ⟶ <i>kašika</i> (Sırpça)",
+   "not": "Rusçada karandaş “kurşun kalem”: kara taş, yani grafit. Macarca alma “elma”, Eski Türkçeden.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Portakal</i> adını hangi ülkeden alıyor?",
+   "secenekler": [
+    [
+     "A",
+     "İspanya"
+    ],
+    [
+     "B",
+     "Portekiz"
+    ],
+    [
+     "C",
+     "Çin"
+    ]
+   ],
+   "alt": "Portakalın hikâyesi profilde ↑",
+   "dogru": "B"
+  }
+ ]
+}

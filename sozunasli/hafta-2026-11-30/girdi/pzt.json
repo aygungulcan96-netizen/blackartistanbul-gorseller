@@ -1,0 +1,118 @@
+{
+ "id": "pzt",
+ "no": "017",
+ "kelime": "çarşı",
+ "tur": "isim · alışveriş yeri",
+ "eski": "čārsū",
+ "dil1": "FARSÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Alışverişe çıktığımız yerin adı, aslında bir yol ağzını anlatıyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "pzt_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Dört taraf",
+   "metin": "Farsça <em>çār</em> “dört” + <em>sū</em> “yön, taraf”."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_3",
+   "etiket": "ANLAM",
+   "sayfa": "3 / 5",
+   "baslik": "Dörtyoldan pazara",
+   "metin": "İlk anlamı <em>dörtyol ağzı</em>; sonra dükkânların sıralandığı yer.",
+   "not": "Biçim de yolda değişti: çārsū ⟶ çārşū ⟶ çarşı."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_4",
+   "etiket": "BU HAFTA",
+   "sayfa": "4 / 5",
+   "baslik": "Yedi gün, yedi yolculuk",
+   "metin": "Farsçadan Rusçaya, Portekiz'den Hindistan'a. Her sabah bir kelime.",
+   "not": "Kaydet, hafta sonunda tekrar bak."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, dört taraf",
+   "metin": "<em>Çarşı</em>, Farsça <em>çārsū</em>: “dört yön”, yani dörtyol ağzı.",
+   "not": "Sizin çarşınız hangi yolların kesiştiği yerde?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "pzt_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Portakal</i> adını nereden alıyor?",
+   "secenekler": [
+    [
+     "A",
+     "Bir ülkeden"
+    ],
+    [
+     "B",
+     "Bir renkten"
+    ],
+    [
+     "C",
+     "Bir ağaçtan"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "portakal"
+  },
+  {
+   "tip": "soru",
+   "ad": "pzt_aksam",
+   "etiket": "HANGİSİ TÜRKÇE?",
+   "sayfa": "",
+   "baslik": "Yalnızca biri Türkçe",
+   "metin": "Üçü de ısıtır. Hangisi aslen Türkçe?",
+   "secenekler": [
+    [
+     "A",
+     "fırın"
+    ],
+    [
+     "B",
+     "ocak"
+    ],
+    [
+     "C",
+     "mangal"
+    ]
+   ]
+  },
+  {
+   "tip": "story",
+   "ad": "pzt_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Çarşı</i>'daki <i>çār</i> ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Pazar"
+    ],
+    [
+     "B",
+     "Dört"
+    ],
+    [
+     "C",
+     "Yol"
+    ]
+   ],
+   "alt": "Çarşının hikâyesi profilde ↑",
+   "dogru": "B"
+  }
+ ]
+}

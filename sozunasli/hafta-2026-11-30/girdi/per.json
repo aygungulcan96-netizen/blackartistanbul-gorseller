@@ -1,0 +1,105 @@
+{
+ "id": "per",
+ "no": "020",
+ "kelime": "oğlak",
+ "tur": "isim · keçi yavrusu",
+ "eski": "oğul + -ak",
+ "dil1": "ESKİ TÜRKÇE",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kökü de eki de bizim: öz Türkçe bir kelime.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "per_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Küçük yavru",
+   "metin": "<em>oğul</em> “yavru, evlat” + küçültme eki <em>-ak</em>: “yavrucuk”."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_3",
+   "etiket": "ESKİ KAYIT",
+   "sayfa": "3 / 5",
+   "baslik": "1070'ten beri",
+   "metin": "Divanü Lügati't-Türk'te “yavrucuk, özellikle <em>keçi yavrusu</em>” anlamıyla geçer."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_4",
+   "etiket": "AYNI KÖKTEN",
+   "sayfa": "4 / 5",
+   "baslik": "Oğlan ile oğlak kardeş",
+   "metin": "<em>Oğlan</em> da aynı <em>oğul</em> kökünden; yalnızca ekleri farklı.",
+   "not": "Gökyüzünde de bir oğlak var: Oğlak burcu, Oğlak Dönencesi."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, oğul",
+   "metin": "<em>Oğlak</em> ile <em>oğul</em> aynı kökten: oğul + -ak.",
+   "not": "Öz Türkçe hangi kelimeyi merak ediyorsunuz?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Semaver</i> aslında ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Kendi kaynayan"
+    ],
+    [
+     "B",
+     "Çay kazanı"
+    ],
+    [
+     "C",
+     "Gümüş kap"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "semaver"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_aksam",
+   "etiket": "DEYİMİN ASLI",
+   "sayfa": "",
+   "baslik": "Kazan kaldırmak",
+   "metin": "Anlamı: topluca <em>baş kaldırmak</em>, karşı çıkmak.",
+   "not": "Yeniçeriler isyana niyetlenince ocak kazanlarını meydana çıkarır, padişahın gönderdiği yemeği reddederdi.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Oğlak</i>'taki <i>-ak</i> eki ne katıyor?",
+   "secenekler": [
+    [
+     "A",
+     "Küçültme"
+    ],
+    [
+     "B",
+     "Çoğul"
+    ],
+    [
+     "C",
+     "Olumsuzluk"
+    ]
+   ],
+   "alt": "Oğlağın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

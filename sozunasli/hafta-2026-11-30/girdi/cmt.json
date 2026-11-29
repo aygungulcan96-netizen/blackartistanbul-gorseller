@@ -1,0 +1,122 @@
+{
+ "id": "cmt",
+ "no": "022",
+ "kelime": "kestane",
+ "tur": "isim · kış yemişi<style>.word{font-size:210px;letter-spacing:-3px}</style>",
+ "eski": "kástanon",
+ "dil1": "YUNANCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kış sokaklarının kokusu, adını Yunancadan alıyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cmt_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Yunancadan",
+   "metin": "Yunanca <em>kastánea</em>, <em>kástanon</em>: “kestane”.",
+   "not": "Latince castanea da aynı kelimeden."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_3",
+   "etiket": "ESKİ KAYIT",
+   "sayfa": "3 / 5",
+   "baslik": "1300'lerden beri",
+   "metin": "Türkçedeki ilk kaydı Codex Cumanicus'ta: <em>kastana</em>."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_4",
+   "etiket": "TARTIŞMA",
+   "sayfa": "4 / 5",
+   "baslik": "Yer adı mı, ağaç mı?",
+   "metin": "Eski Yunanlar kelimeyi Kastana adlı yerlere bağladı.",
+   "not": "Bugün daha çok, yerlerin adını ağaçtan aldığı düşünülüyor."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, Yunanca",
+   "metin": "<em>Kestane</em>, Yunanca <em>kástanon</em>'dan geliyor.",
+   "not": "Kestane kebap mı, kestane şekeri mi?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Hindi</i> adını nereden alıyor?",
+   "secenekler": [
+    [
+     "A",
+     "Hindistan"
+    ],
+    [
+     "B",
+     "Amerika"
+    ],
+    [
+     "C",
+     "Türkiye"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "hindi"
+  },
+  {
+   "tip": "soru",
+   "ad": "cmt_aksam",
+   "etiket": "HAFTANIN BÜYÜK QUIZ'İ",
+   "sayfa": "",
+   "baslik": "Biri öz Türkçe",
+   "metin": "Bu haftanın kelimelerinden hangisi?",
+   "secenekler": [
+    [
+     "A",
+     "semaver"
+    ],
+    [
+     "B",
+     "oğlak"
+    ],
+    [
+     "C",
+     "kaşkol"
+    ],
+    [
+     "D",
+     "çarşı"
+    ]
+   ]
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Kestane</i> ile aynı kökten Latince kelime?",
+   "secenekler": [
+    [
+     "A",
+     "castanea"
+    ],
+    [
+     "B",
+     "castellum"
+    ],
+    [
+     "C",
+     "cassata"
+    ]
+   ],
+   "alt": "Kestanenin hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

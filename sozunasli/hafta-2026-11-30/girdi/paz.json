@@ -1,0 +1,106 @@
+{
+ "id": "paz",
+ "no": "023",
+ "kelime": "hindi",
+ "tur": "isim · kümes hayvanı",
+ "eski": "hindī",
+ "dil1": "ARAPÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Bu kuşun adı Türkçede Hindistan'ı, İngilizcede Türkiye'yi gösteriyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "paz_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Hintli",
+   "metin": "Arapça ve Farsça <em>hindī</em>: “Hint'e ait, Hintli”."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_3",
+   "etiket": "YANLIŞ ADRES",
+   "sayfa": "3 / 5",
+   "baslik": "Batı Hint Adaları",
+   "metin": "Kuş Amerika'dan geldi; Amerika o zaman <em>“Hint”</em> sanılıyordu.",
+   "not": "Fransızca dinde de “Hint tavuğu”ndan."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "İngilizcede Türkiye",
+   "metin": "İngilizce <em>turkey</em> önce Osmanlı toprakları üzerinden gelen beç tavuğunun adıydı.",
+   "not": "Amerika kuşu onunla karıştırıldı, adı ona geçti."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, Hindistan",
+   "metin": "<em>Hindi</em> “Hintli” demek; kuş ise aslında Amerikalı.",
+   "not": "Yarın yeni hafta, yeni kelimeler. Takipte kal.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Ispanak</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "İspanyolca"
+    ],
+    [
+     "B",
+     "Farsça"
+    ],
+    [
+     "C",
+     "Latince"
+    ]
+   ],
+   "alt": "Cevap pazartesi sabahı, yeni gönderide.",
+   "kelime": "ıspanak"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_aksam",
+   "etiket": "HAFTANIN ÖZETİ",
+   "sayfa": "30 KASIM – 6 ARALIK",
+   "baslik": "Bu haftanın 14 kelimesi",
+   "metin": "<div style=\"display:grid;grid-template-columns:1fr 1fr;column-gap:40px;font-size:36px;line-height:1.55\"><div><em>çarşı</em> Farsça<br><em>portakal</em> Portekiz<br><em>kaşkol</em> Fransızca<br><em>oğlak</em> Türkçe<br><em>semaver</em> Rusça<br><em>kestane</em> Yunanca<br><em>hindi</em> Hindistan</div><div><em>anahtar</em> Yunanca<br><em>haki</em> Farsça<br><em>salata</em> Venedikçe<br><em>divan</em> Farsça<br><em>kaymak</em> Türkçe<br><em>mandalina</em> Portekizce<br><em>kibrit</em> Arapça</div></div>",
+   "not": "Hangisi seni en çok şaşırttı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "İngilizcede <i>hindi</i>'nin adı ne?",
+   "secenekler": [
+    [
+     "A",
+     "turkey"
+    ],
+    [
+     "B",
+     "india"
+    ],
+    [
+     "C",
+     "peru"
+    ]
+   ],
+   "alt": "Hindinin hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

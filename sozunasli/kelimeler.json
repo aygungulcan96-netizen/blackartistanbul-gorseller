@@ -55,7 +55,17 @@
     "hikmet",
     "hekim",
     "mahkeme",
-    "hükümet"
+    "hükümet",
+    "ocak",
+    "mangal",
+    "fırın",
+    "alma",
+    "istanbul",
+    "hastane",
+    "eczane",
+    "postane",
+    "meyhane",
+    "kahvehane"
   ],
   "planlandi": [
     {
@@ -234,6 +244,91 @@
       "tur": "carousel",
       "no": "017",
       "not": "29 Kasım 13:00 hikâyesinde duyurulacak: 'Çarşı aslında ne demek? A) Dört taraf B) Kapalı pazar C) Su başı'. Doğru cevap A (Farsça çār 'dört' + sū 'taraf, cihet': iki pazar sokağının kesiştiği dört yol ağzı). Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://kureansiklopedi.com/tr/detay/carsi-sozluk , https://islamansiklopedisi.org.tr/pazar"
+    },
+    {
+      "kelime": "portakal",
+      "tarih": "2026-12-01",
+      "tur": "carousel",
+      "no": "018"
+    },
+    {
+      "kelime": "kaşkol",
+      "tarih": "2026-12-02",
+      "tur": "carousel",
+      "no": "019"
+    },
+    {
+      "kelime": "oğlak",
+      "tarih": "2026-12-03",
+      "tur": "carousel",
+      "no": "020"
+    },
+    {
+      "kelime": "semaver",
+      "tarih": "2026-12-04",
+      "tur": "carousel",
+      "no": "021"
+    },
+    {
+      "kelime": "kestane",
+      "tarih": "2026-12-05",
+      "tur": "carousel",
+      "no": "022"
+    },
+    {
+      "kelime": "hindi",
+      "tarih": "2026-12-06",
+      "tur": "carousel",
+      "no": "023"
+    },
+    {
+      "kelime": "anahtar",
+      "tarih": "2026-11-30",
+      "tur": "reels",
+      "no": "R16"
+    },
+    {
+      "kelime": "haki",
+      "tarih": "2026-12-01",
+      "tur": "reels",
+      "no": "R17"
+    },
+    {
+      "kelime": "salata",
+      "tarih": "2026-12-02",
+      "tur": "reels",
+      "no": "R18"
+    },
+    {
+      "kelime": "divan",
+      "tarih": "2026-12-03",
+      "tur": "reels",
+      "no": "R19"
+    },
+    {
+      "kelime": "kaymak",
+      "tarih": "2026-12-04",
+      "tur": "reels",
+      "no": "R20"
+    },
+    {
+      "kelime": "mandalina",
+      "tarih": "2026-12-05",
+      "tur": "reels",
+      "no": "R21"
+    },
+    {
+      "kelime": "kibrit",
+      "tarih": "2026-12-06",
+      "tur": "reels",
+      "no": "R22"
+    },
+    {
+      "kelime": "ıspanak",
+      "tarih": "2026-12-07",
+      "tur": "carousel",
+      "no": "024",
+      "not": "6 Aralık 13:00 hikâyesinde duyurulacak: 'Ispanak Türkçeye hangi dilden geldi? A) İspanyolca B) Farsça C) Latince'. Doğru cevap B (Farsça ispanāḫ; Orta Farsça *spanāg'dan; Türkçede ilk kayıt Codex Cumanicus, 1300; İspanya ile ilgisi yok, 'İspanyol sebzesi' yorumu halk etimolojisi). Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://nisanyansozluk.com/?k=%C4%B1spanak , https://www.etimolojiturkce.com/kelime/%C4%B1spanak/ , https://www.etymonline.com/word/spinach"
     }
   ],
   "havuz": []

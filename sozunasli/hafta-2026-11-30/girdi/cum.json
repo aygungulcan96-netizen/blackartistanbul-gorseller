@@ -1,0 +1,106 @@
+{
+ "id": "cum",
+ "no": "021",
+ "kelime": "semaver",
+ "tur": "isim · çay kazanı<style>.word{font-size:210px;letter-spacing:-3px}</style>",
+ "eski": "samovár",
+ "dil1": "RUSÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Çayı kaynatan bu kabın adı, kendini anlatıyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cum_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Kendi kendine",
+   "metin": "Rusça <em>samo-</em> “kendi” + <em>varít'</em> “kaynatmak, pişirmek”."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_3",
+   "etiket": "ANLAM",
+   "sayfa": "3 / 5",
+   "baslik": "Kendi kaynayan",
+   "metin": "<em>samovár</em>: suyu kendi kendine kaynatan kap.",
+   "not": "Türkçedeki ilk kayıtlarından biri 1899 tarihli."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Farsçada da var",
+   "metin": "Kelime Rusçadan Farsçaya da geçti: <em>samāvar</em>.",
+   "not": "Çayın yolu, semaverin yoluyla kesişti."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, kendi kaynayan",
+   "metin": "<em>Semaver</em>, Rusça <em>samovár</em>: “kendi kaynayan”.",
+   "not": "Sizin evde semaver var mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Kestane</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Yunanca"
+    ],
+    [
+     "B",
+     "Farsça"
+    ],
+    [
+     "C",
+     "Arapça"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "kestane"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_aksam",
+   "etiket": "AYNI KÖKTEN",
+   "sayfa": "",
+   "baslik": "Tek kök: hāne",
+   "metin": "<em>hastane, eczane, postane,<br>kütüphane, meyhane, kahvehane</em>",
+   "not": "Farsça <em>hāne</em> “ev”. Hastane, “hastahane”nin kısalmışı: hastaların evi.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Semaver</i>'deki <i>samo-</i> ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Kendi"
+    ],
+    [
+     "B",
+     "Su"
+    ],
+    [
+     "C",
+     "Çay"
+    ]
+   ],
+   "alt": "Semaverin hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

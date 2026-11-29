@@ -1,0 +1,106 @@
+{
+ "id": "car",
+ "no": "019",
+ "kelime": "kaşkol",
+ "tur": "isim · boyun atkısı",
+ "eski": "cache-col",
+ "dil1": "FRANSIZCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kışın boynumuza sardığımız şeyin adı, ne işe yaradığını söylüyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "car_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Boyun saklayan",
+   "metin": "Fransızca <em>cacher</em> “saklamak, örtmek” + <em>col</em> “boyun”."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_3",
+   "etiket": "ANLAM",
+   "sayfa": "3 / 5",
+   "baslik": "Kelimesi kelimesine",
+   "metin": "<em>cache-col</em>: “boynu örten”, yani boyunluk.",
+   "not": "Türkçede ilk kayıtlarından biri Ahmet Rasim'in Şehir Mektupları'nda."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_4",
+   "etiket": "KULLANIM",
+   "sayfa": "4 / 5",
+   "baslik": "Atkı mı, kaşkol mu?",
+   "metin": "İkisi de boyna sarılır; biri Fransızcadan geldi, öteki Türkçe.",
+   "not": "Sizin evde hangisi denir?"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, boynu saklayan",
+   "metin": "<em>Kaşkol</em>, Fransızca <em>cache-col</em>: “boynu saklayan”.",
+   "not": "Yarın öz Türkçe bir kelime var. Takipte kal.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "car_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Oğlak</i> hangi kelimeyle akraba?",
+   "secenekler": [
+    [
+     "A",
+     "Oğul"
+    ],
+    [
+     "B",
+     "Ağıl"
+    ],
+    [
+     "C",
+     "Olgun"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "oğlak"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_aksam",
+   "etiket": "YANLIŞ BİLİNENLER",
+   "sayfa": "",
+   "baslik": "İstanbul “İslambol” mu?",
+   "metin": "Adın “İslam'ı bol” anlamındaki <em>İslambol</em>'dan geldiği sanılır. Oysa kaynağı Orta Yunanca <em>eis tin polin</em>: “şehre”.",
+   "not": "İslambol, sonradan yapılmış bir kelime oyunu.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "car_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Kaşkol</i>'daki <i>col</i> ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Boyun"
+    ],
+    [
+     "B",
+     "Yün"
+    ],
+    [
+     "C",
+     "Soğuk"
+    ]
+   ],
+   "alt": "Kaşkolün hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}
