@@ -82,8 +82,8 @@
         "https://www.edebiyathaber.net/43-uluslararasi-istanbul-kitap-fuari-12-aralikta-basliyor-2/"
       ],
       "onay": true,
-      "paylasildi": false,
-      "media_id": null,
+      "paylasildi": true,
+      "media_id": "18110257934256284",
       "hikaye_paylasildi": false
     }
   ]
