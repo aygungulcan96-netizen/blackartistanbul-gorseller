@@ -1,0 +1,107 @@
+{
+ "id": "cum",
+ "no": "028",
+ "kelime": "çikolata",
+ "tur": "isim · kakao ürünü<style>.word{font-size:200px;letter-spacing:-3px}</style>",
+ "eski": "xocolatl",
+ "dil1": "NAHUATL",
+ "dil2": "TÜRKÇE",
+ "teaser": "Okyanus aşıp gelen bu tatlının adı, Aztek dilinden.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cum_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Aztekçeden",
+   "metin": "Nahuatl (Aztek dili) <em>xocolatl</em>; çoğu kaynak “acı su” diye açıklar.",
+   "not": "Bu açıklama yaygın ama kesin değil."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_3",
+   "etiket": "YOLCULUK",
+   "sayfa": "3 / 5",
+   "baslik": "Okyanusun öte yakası",
+   "metin": "Önce İspanyolca <em>chocolate</em>, sonra İtalyanca <em>cioccolata</em>.",
+   "not": "Türkçeye İtalyancadan geçti."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_4",
+   "etiket": "ESKİ KAYIT",
+   "sayfa": "4 / 5",
+   "baslik": "1792'den beri",
+   "metin": "Türkçede ilk kayıtlarından biri bir Viyana elçisinin sefaretnamesinde.",
+   "not": "Aztekler içeceği soğuk, İspanyollar sıcak içerdi."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, Aztekçe",
+   "metin": "<em>Çikolata</em>'nın kökü Nahuatl dilindeki <em>xocolatl</em>.",
+   "not": "Sütlü mü, bitter mi?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Salep</i>'in adında hangi hayvan saklı?",
+   "secenekler": [
+    [
+     "A",
+     "Tilki"
+    ],
+    [
+     "B",
+     "Keçi"
+    ],
+    [
+     "C",
+     "Kuş"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "salep"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_aksam",
+   "etiket": "AYNI KÖKTEN",
+   "sayfa": "",
+   "baslik": "Tek kök: s-l-m",
+   "metin": "<em>selam, selamet, teslim,<br>İslam, Müslüman, silm</em>",
+   "not": "Arapça s-l-m kökü “esenlik, barış, teslim olma” fikrini taşır. İbranice shalom da aynı Sami köktendir.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Çikolata</i> Türkçeye hangi dil yoluyla geldi?",
+   "secenekler": [
+    [
+     "A",
+     "İtalyanca"
+    ],
+    [
+     "B",
+     "Arapça"
+    ],
+    [
+     "C",
+     "Rusça"
+    ]
+   ],
+   "alt": "Çikolatanın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

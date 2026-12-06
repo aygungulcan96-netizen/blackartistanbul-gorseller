@@ -1,0 +1,119 @@
+{
+ "id": "pzt",
+ "no": "024",
+ "kelime": "ıspanak",
+ "tur": "isim · yeşil yapraklı sebze<style>.word{font-size:210px;letter-spacing:-3px}</style>",
+ "eski": "ispanāḫ",
+ "dil1": "FARSÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Adı İspanya'yı çağrıştırıyor, ama yolu başka yerden geçiyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "pzt_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Farsçadan",
+   "metin": "Farsça <em>ispanāḫ</em>; daha gerisi Orta Farsça <em>*spanāg</em>.",
+   "not": "Arapçaya isfanāj olarak, oradan Avrupa dillerine geçti."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_3",
+   "etiket": "YANLIŞ İZ",
+   "sayfa": "3 / 5",
+   "baslik": "İspanya ile ilgisi yok",
+   "metin": "“İspanyol otu” yorumu bir <em>halk etimolojisi</em>.",
+   "not": "İspanyolca espinaca da Arapça üzerinden aynı Farsça kelimeden."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_4",
+   "etiket": "ESKİ KAYIT",
+   "sayfa": "4 / 5",
+   "baslik": "Yaklaşık 1300'den",
+   "metin": "Kıpçakça <em>Codex Cumanicus</em>'ta “ispanak” biçimiyle geçer.",
+   "not": "Bu hafta: Aztekçeden Macarcaya yedi yolculuk."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, Farsça",
+   "metin": "<em>Ispanak</em>, Farsça <em>ispanāḫ</em>'tan geliyor; İspanya'dan değil.",
+   "not": "Sizce ıspanak mı, pazı mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "pzt_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Pantolon</i> adını nereden alıyor?",
+   "secenekler": [
+    [
+     "A",
+     "Bir tiyatro karakterinden"
+    ],
+    [
+     "B",
+     "Bir şehirden"
+    ],
+    [
+     "C",
+     "Bir kumaştan"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "pantolon"
+  },
+  {
+   "tip": "soru",
+   "ad": "pzt_aksam",
+   "etiket": "HANGİSİ TÜRKÇE?",
+   "sayfa": "",
+   "baslik": "Yalnızca biri Türkçe",
+   "metin": "Üçü de sofrada. Hangisi aslen Türkçe?",
+   "secenekler": [
+    [
+     "A",
+     "tabak"
+    ],
+    [
+     "B",
+     "kase"
+    ],
+    [
+     "C",
+     "çatal"
+    ]
+   ]
+  },
+  {
+   "tip": "story",
+   "ad": "pzt_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Ispanak</i> adını İspanya'dan mı alıyor?",
+   "secenekler": [
+    [
+     "A",
+     "Evet, oradan"
+    ],
+    [
+     "B",
+     "Hayır, Farsçadan"
+    ],
+    [
+     "C",
+     "Hayır, Latinceden"
+    ]
+   ],
+   "alt": "Ispanağın hikâyesi profilde ↑",
+   "dogru": "B"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "cmt",
+ "no": "029",
+ "kelime": "salep",
+ "tur": "isim · kış içeceği",
+ "eski": "ṯaʿlab",
+ "dil1": "ARAPÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kış akşamlarının sıcak içeceği, adını bir hayvandan alıyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cmt_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Tilki",
+   "metin": "Arapça <em>ṯaʿlab</em>: “tilki”.",
+   "not": "Uzun bir bitki adının kısalmış hâli."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_3",
+   "etiket": "BİTKİ",
+   "sayfa": "3 / 5",
+   "baslik": "Orkide yumrusu",
+   "metin": "Salep, bir <em>orkide</em> türünün yumrusundan elde edilen toz.",
+   "not": "Arapçada bitkinin adı “tilki yumrusu” gibi bir benzetmeydi."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "İngilizcede de salep",
+   "metin": "İngilizce <em>salep</em> Türkçeden alındı.",
+   "not": "Türkçede ilk kayıtlarından biri Evliya Çelebi'de."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, tilki",
+   "metin": "<em>Salep</em>, Arapça <em>ṯaʿlab</em> “tilki”den geliyor.",
+   "not": "Salep mi, boza mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Poyraz</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Yunanca"
+    ],
+    [
+     "B",
+     "Arapça"
+    ],
+    [
+     "C",
+     "Eski Türkçe"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "poyraz"
+  },
+  {
+   "tip": "soru",
+   "ad": "cmt_aksam",
+   "etiket": "HAFTANIN BÜYÜK QUIZ'İ",
+   "sayfa": "",
+   "baslik": "Biri öz Türkçe",
+   "metin": "Bu haftanın kelimelerinden hangisi?",
+   "secenekler": [
+    [
+     "A",
+     "soba"
+    ],
+    [
+     "B",
+     "yelek"
+    ],
+    [
+     "C",
+     "kumbara"
+    ],
+    [
+     "D",
+     "palto"
+    ]
+   ]
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Salep</i> hangi bitkiden elde edilir?",
+   "secenekler": [
+    [
+     "A",
+     "Orkide"
+    ],
+    [
+     "B",
+     "Lale"
+    ],
+    [
+     "C",
+     "Gül"
+    ]
+   ],
+   "alt": "Salebin hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "car",
+ "no": "026",
+ "kelime": "kumbara",
+ "tur": "isim · para biriktirme kutusu<style>.word{font-size:210px;letter-spacing:-3px}</style>",
+ "eski": "ḫumbāre",
+ "dil1": "FARSÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Bozuk paraların evi; adının bir de patlayıcı geçmişi var.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "car_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Küçük küp",
+   "metin": "Farsça <em>ḫumbāre</em>: <em>ḫum</em> “küp” kelimesinin küçültmesi."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_3",
+   "etiket": "İKİ ANLAM",
+   "sayfa": "3 / 5",
+   "baslik": "Kumbara ve humbara",
+   "metin": "Osmanlıcada <em>humbara</em> barut doldurulmuş demir mermi demekti.",
+   "not": "Para kutusu anlamı da 1500'lerden beri kayıtlı."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_4",
+   "etiket": "ORDUDA",
+   "sayfa": "4 / 5",
+   "baslik": "Humbaracılar",
+   "metin": "Osmanlı ordusunda humbara atan askerlere <em>humbaracı</em> denirdi.",
+   "not": "Humbaracı Ocağı 1733'te Avrupa usulüne göre yeniden düzenlendi."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, bomba",
+   "metin": "<em>Humbara</em> bir mermiydi; <em>kumbara</em> içi doldurulan küçük küp.",
+   "not": "Çocukken kumbaranız var mıydı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "car_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Soba</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Rusça"
+    ],
+    [
+     "B",
+     "Macarca"
+    ],
+    [
+     "C",
+     "Almanca"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "soba"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_aksam",
+   "etiket": "YANLIŞ BİLİNENLER",
+   "sayfa": "",
+   "baslik": "Yalnış mı, yanlız mı?",
+   "metin": "Doğrusu <em>yanlış</em>: kökü yanılmak.<br>Doğrusu <em>yalnız</em>: Eski Türkçe yalıŋ'dan.",
+   "not": "Kökü hatırlayınca yazım kolaylaşıyor: yanıl-mak ⟶ yanlış, yalın ⟶ yalnız.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "car_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Kumbara</i>'nın Farsça aslı ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Küçük küp"
+    ],
+    [
+     "B",
+     "Para kesesi"
+    ],
+    [
+     "C",
+     "Demir kutu"
+    ]
+   ],
+   "alt": "Kumbaranın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

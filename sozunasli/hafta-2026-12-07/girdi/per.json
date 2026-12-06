@@ -1,0 +1,107 @@
+{
+ "id": "per",
+ "no": "027",
+ "kelime": "soba",
+ "tur": "isim · ısıtma aracı",
+ "eski": "szoba",
+ "dil1": "MACARCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kışın ısındığımız bu aracın adı, Macarcada bir odayı anlatıyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "per_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Macarcadan",
+   "metin": "Macarca <em>szoba</em>: önce “ocaklı oda”, bugün yalnızca <em>oda</em>.",
+   "not": "Türkçedeki ilk kayıtlarından biri Evliya Çelebi'de."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_3",
+   "etiket": "DAHA GERİSİ",
+   "sayfa": "3 / 5",
+   "baslik": "Almanca Stube",
+   "metin": "Macarca kelime Eski Yüksek Almanca <em>stuba</em>'dan: “ısıtılan oda”.",
+   "not": "Bugünkü Almanca Stube de aynı kelime."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_4",
+   "etiket": "KOMŞULARDA",
+   "sayfa": "4 / 5",
+   "baslik": "Sırpçada da oda",
+   "metin": "Sırpça, Hırvatça ve Slovencede <em>soba</em> hâlâ “oda” demek.",
+   "not": "Biz odayı değil, onu ısıtan aracı aldık."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, Macarca",
+   "metin": "<em>Soba</em>, Macarca <em>szoba</em>'dan; daha gerisi Almanca.",
+   "not": "Sizin evde soba var mı, vardı mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Çikolata</i>'nın kökü hangi dilde?",
+   "secenekler": [
+    [
+     "A",
+     "İspanyolca"
+    ],
+    [
+     "B",
+     "Aztekçe"
+    ],
+    [
+     "C",
+     "İtalyanca"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "çikolata"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_aksam",
+   "etiket": "DEYİMİN ASLI",
+   "sayfa": "",
+   "baslik": "Pabucu dama atılmak",
+   "metin": "Anlamı: <em>gözden düşmek</em>, değerini yitirmek.",
+   "not": "Rivayete göre esnaf loncalarında çürük mal yapan ayakkabıcının pabucu dama atılırmış.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "Macarca <i>szoba</i> bugün ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Oda"
+    ],
+    [
+     "B",
+     "Ateş"
+    ],
+    [
+     "C",
+     "Duman"
+    ]
+   ],
+   "alt": "Sobanın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

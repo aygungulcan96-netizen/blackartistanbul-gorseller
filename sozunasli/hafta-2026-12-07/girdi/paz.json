@@ -1,0 +1,106 @@
+{
+ "id": "paz",
+ "no": "030",
+ "kelime": "poyraz",
+ "tur": "isim · kuzeyden esen rüzgâr<style>.word{font-size:185px;letter-spacing:-3px}</style>",
+ "eski": "boréas",
+ "dil1": "YUNANCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kışın kapıyı çarpan rüzgârın adı, bir mitoloji tanrısından.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "paz_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Kuzey rüzgârı",
+   "metin": "Yunanca <em>boréas</em>: “kuzey rüzgârı”.",
+   "not": "Rumca söylenişi voreas; p sesinin nasıl geldiği tam açık değil."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_3",
+   "etiket": "MİTOLOJİ",
+   "sayfa": "3 / 5",
+   "baslik": "Rüzgâr tanrısı",
+   "metin": "Yunan mitolojisinde <em>Boreas</em>, kuzey rüzgârının tanrısı."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_4",
+   "etiket": "ESKİ KAYIT",
+   "sayfa": "4 / 5",
+   "baslik": "Önce “foryaz”",
+   "metin": "Eski metinlerde <em>foryaz</em> biçimiyle geçer.",
+   "not": "Lodos da Yunancadan: nótos “güney rüzgârı”."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, Yunanca",
+   "metin": "<em>Poyraz</em>, Yunanca <em>boréas</em>'tan geliyor.",
+   "not": "Yarın yeni hafta, yeni kelimeler. Takipte kal.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Tebeşir</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Fransızca"
+    ],
+    [
+     "B",
+     "Farsça"
+    ],
+    [
+     "C",
+     "Yunanca"
+    ]
+   ],
+   "alt": "Cevap pazartesi sabahı, yeni gönderide.",
+   "kelime": "tebeşir"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_aksam",
+   "etiket": "HAFTANIN ÖZETİ",
+   "sayfa": "7 – 13 ARALIK",
+   "baslik": "Bu haftanın 14 kelimesi",
+   "metin": "<div style=\"display:grid;grid-template-columns:1fr 1fr;column-gap:40px;font-size:36px;line-height:1.55\"><div><em>ıspanak</em> Farsça<br><em>pantolon</em> Fransızca<br><em>kumbara</em> Farsça<br><em>soba</em> Macarca<br><em>çikolata</em> Nahuatl<br><em>salep</em> Arapça<br><em>poyraz</em> Yunanca</div><div><em>patates</em> Taíno<br><em>yelek</em> Türkçe<br><em>hamam</em> Arapça<br><em>palto</em> Fransızca<br><em>çorap</em> Arapça<br><em>lodos</em> Yunanca<br><em>Noel</em> Latince</div></div>",
+   "not": "Hangisi seni en çok şaşırttı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "Yunanca <i>Boreas</i> hangi rüzgâr?",
+   "secenekler": [
+    [
+     "A",
+     "Kuzey rüzgârı"
+    ],
+    [
+     "B",
+     "Güney rüzgârı"
+    ],
+    [
+     "C",
+     "Batı rüzgârı"
+    ]
+   ],
+   "alt": "Poyrazın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

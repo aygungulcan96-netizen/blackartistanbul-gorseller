@@ -1,0 +1,107 @@
+{
+ "id": "sal",
+ "no": "025",
+ "kelime": "pantolon",
+ "tur": "isim · giysi<style>.word{font-size:200px;letter-spacing:-3px}</style>",
+ "eski": "pantalon",
+ "dil1": "FRANSIZCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Her gün giydiğimiz bu giysinin adı, bir sahne karakterinden.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "sal_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Fransızcadan",
+   "metin": "Türkçeye Fransızca <em>pantalon</em>'dan geçti.",
+   "not": "Osmanlıcada pantalon ve pantolon diye iki yazımı var."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_3",
+   "etiket": "SAHNE",
+   "sayfa": "3 / 5",
+   "baslik": "Pantalone",
+   "metin": "İtalyan halk tiyatrosunda <em>Pantalone</em>: yaşlı, cimri bir Venedikli tüccar.",
+   "not": "Dar, uzun pantolonuyla tanınırdı; giysi onun adını aldı."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "İngilizce pants",
+   "metin": "İngilizce <em>pants</em> da <em>pantaloons</em>'un kısalmışı.",
+   "not": "Adın bir azizden geldiği söylenir; bu kesin değil."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, bir karakterden",
+   "metin": "<em>Pantolon</em>, sahnedeki <em>Pantalone</em>'nin giysisinden.",
+   "not": "Adını bir kişiden alan başka eşya biliyor musunuz?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Kumbara</i> Osmanlıcada başka neydi?",
+   "secenekler": [
+    [
+     "A",
+     "Bomba"
+    ],
+    [
+     "B",
+     "Kese"
+    ],
+    [
+     "C",
+     "Sandık"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "kumbara"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_aksam",
+   "etiket": "GÖÇMEN KELİMELER",
+   "sayfa": "",
+   "baslik": "Türkçeden dünyaya",
+   "metin": "<em>dolma</em> ⟶ <i>dolmás</i> (Yunanca)<br><em>kalpak</em> ⟶ <i>colback</i> (Fransızca)<br><em>sucuk</em> ⟶ <i>sudžuk</i> (Bulgarca, Sırpça)",
+   "not": "Üçü de Osmanlı Türkçesinden komşu dillere geçti; kalpak Fransızcada bir asker başlığının adı oldu.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Pantalone</i> kimdi?",
+   "secenekler": [
+    [
+     "A",
+     "Bir sahne karakteri"
+    ],
+    [
+     "B",
+     "Fransız bir terzi"
+    ],
+    [
+     "C",
+     "Bir İtalyan kral"
+    ]
+   ],
+   "alt": "Pantolonun hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

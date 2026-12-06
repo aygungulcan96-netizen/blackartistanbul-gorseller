@@ -65,7 +65,23 @@
     "eczane",
     "postane",
     "meyhane",
-    "kahvehane"
+    "kahvehane",
+    "çatal",
+    "kase",
+    "dolma",
+    "kalpak",
+    "sucuk",
+    "yanlış",
+    "yalnız",
+    "selam",
+    "selamet",
+    "teslim",
+    "İslam",
+    "Müslüman",
+    "silm",
+    "humma",
+    "stube",
+    "izbe"
   ],
   "planlandi": [
     {
@@ -329,6 +345,91 @@
       "tur": "carousel",
       "no": "024",
       "not": "6 Aralık 13:00 hikâyesinde duyurulacak: 'Ispanak Türkçeye hangi dilden geldi? A) İspanyolca B) Farsça C) Latince'. Doğru cevap B (Farsça ispanāḫ; Orta Farsça *spanāg'dan; Türkçede ilk kayıt Codex Cumanicus, 1300; İspanya ile ilgisi yok, 'İspanyol sebzesi' yorumu halk etimolojisi). Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://nisanyansozluk.com/?k=%C4%B1spanak , https://www.etimolojiturkce.com/kelime/%C4%B1spanak/ , https://www.etymonline.com/word/spinach"
+    },
+    {
+      "kelime": "pantolon",
+      "tarih": "2026-12-08",
+      "tur": "carousel",
+      "no": "025"
+    },
+    {
+      "kelime": "kumbara",
+      "tarih": "2026-12-09",
+      "tur": "carousel",
+      "no": "026"
+    },
+    {
+      "kelime": "soba",
+      "tarih": "2026-12-10",
+      "tur": "carousel",
+      "no": "027"
+    },
+    {
+      "kelime": "çikolata",
+      "tarih": "2026-12-11",
+      "tur": "carousel",
+      "no": "028"
+    },
+    {
+      "kelime": "salep",
+      "tarih": "2026-12-12",
+      "tur": "carousel",
+      "no": "029"
+    },
+    {
+      "kelime": "poyraz",
+      "tarih": "2026-12-13",
+      "tur": "carousel",
+      "no": "030"
+    },
+    {
+      "kelime": "patates",
+      "tarih": "2026-12-07",
+      "tur": "reels",
+      "no": "R23"
+    },
+    {
+      "kelime": "yelek",
+      "tarih": "2026-12-08",
+      "tur": "reels",
+      "no": "R24"
+    },
+    {
+      "kelime": "hamam",
+      "tarih": "2026-12-09",
+      "tur": "reels",
+      "no": "R25"
+    },
+    {
+      "kelime": "palto",
+      "tarih": "2026-12-10",
+      "tur": "reels",
+      "no": "R26"
+    },
+    {
+      "kelime": "çorap",
+      "tarih": "2026-12-11",
+      "tur": "reels",
+      "no": "R27"
+    },
+    {
+      "kelime": "lodos",
+      "tarih": "2026-12-12",
+      "tur": "reels",
+      "no": "R28"
+    },
+    {
+      "kelime": "Noel",
+      "tarih": "2026-12-13",
+      "tur": "reels",
+      "no": "R29"
+    },
+    {
+      "kelime": "tebeşir",
+      "tarih": "2026-12-14",
+      "tur": "carousel",
+      "no": "031",
+      "not": "13 Aralık 13:00 hikâyesinde duyurulacak: 'Tebeşir Türkçeye hangi dilden geldi? A) Fransızca B) Farsça C) Yunanca'. Doğru cevap B (Farsça tabāşīr; daha gerisi Sanskritçe tvakṣīrā 'şeker kamışı özü' olarak verilir; Türkçede Câmi-ül Fürs 1501 'tebāşir', Meninski 1680 'tebeşir'). Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://www.nisanyansozluk.com/kelime/tebe%C5%9Fir , https://www.etimolojiturkce.com/kelime/tebe%C5%9Fir/"
     }
   ],
   "havuz": []
