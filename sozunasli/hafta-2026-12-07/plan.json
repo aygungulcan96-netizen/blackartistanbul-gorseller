@@ -126,7 +126,7 @@
    "https://en.wikipedia.org/wiki/Pantalone",
    "https://fr.wiktionary.org/wiki/pantalon"
   ],
-  "onay": false,
+  "onay": true,
   "paylasildi": false,
   "media_id": null
  },
@@ -147,7 +147,7 @@
    "https://dergipark.org.tr/en/download/article-file/648643",
    "https://en.wiktionary.com/wiki/gilet"
   ],
-  "onay": false,
+  "onay": true,
   "paylasildi": false,
   "media_id": null
  },
@@ -161,7 +161,7 @@
    "sozunasli/hafta-2026-12-07/sal_ogle_hikaye.jpg"
   ],
   "kaynaklar": [],
-  "onay": false,
+  "onay": true,
   "paylasildi": false,
   "media_id": null
  },
@@ -182,7 +182,7 @@
    "https://kaikki.org/dictionary/All%20languages%20combined/meaning/%D9%82/%D9%82%D9%84/%D9%82%D9%84%D9%BE%D8%A7%D9%82.html",
    "https://www.nisanyansozluk.com/kelime/sucuk"
   ],
-  "onay": false,
+  "onay": true,
   "paylasildi": false,
   "media_id": null
  },
@@ -196,7 +196,7 @@
    "sozunasli/hafta-2026-12-07/sal_aksam_hikaye.jpg"
   ],
   "kaynaklar": [],
-  "onay": false,
+  "onay": true,
   "paylasildi": false,
   "media_id": null
  },
