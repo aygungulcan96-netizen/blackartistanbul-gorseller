@@ -219,7 +219,7 @@
    "https://www.etimolojiturkce.com/kelime/kumbara/",
    "https://kureansiklopedi.com/tr/detay/humbaraci"
   ],
-  "onay": false,
+  "onay": true,
   "paylasildi": false,
   "media_id": null
  },
@@ -238,7 +238,7 @@
    "https://islamansiklopedisi.org.tr/hamam",
    "https://www.etimolojiturkce.com/kelime/hamam/"
   ],
-  "onay": false,
+  "onay": true,
   "paylasildi": false,
   "media_id": null
  },
@@ -252,7 +252,7 @@
    "sozunasli/hafta-2026-12-07/car_ogle_hikaye.jpg"
   ],
   "kaynaklar": [],
-  "onay": false,
+  "onay": true,
   "paylasildi": false,
   "media_id": null
  },
@@ -272,9 +272,9 @@
    "https://www.etimolojiturkce.com/kelime/yaln%C4%B1z/",
    "https://kaikki.org/dictionary/Turkish/meaning/y/ya/yanl%C4%B1%C5%9F.html"
   ],
-  "onay": false,
-  "paylasildi": false,
-  "media_id": null
+  "onay": true,
+  "paylasildi": true,
+  "media_id": "17923805139523542"
  },
  {
   "id": "2026-12-09_2100",
@@ -286,7 +286,7 @@
    "sozunasli/hafta-2026-12-07/car_aksam_hikaye.jpg"
   ],
   "kaynaklar": [],
-  "onay": false,
+  "onay": true,
   "paylasildi": false,
   "media_id": null
  },
