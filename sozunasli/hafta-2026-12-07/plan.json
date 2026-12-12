@@ -489,9 +489,9 @@
    "https://www.etimolojiturkce.com/kelime/salep/",
    "https://www.etymonline.com/word/salep"
   ],
-  "onay": false,
-  "paylasildi": false,
-  "media_id": null
+  "onay": true,
+  "paylasildi": true,
+  "media_id": "18660032629051553"
  },
  {
   "id": "2026-12-12_1200",
@@ -509,9 +509,9 @@
    "https://www.etimolojiturkce.com/kelime/lodos/",
    "https://kureansiklopedi.com/tr/detay/lodos-748486"
   ],
-  "onay": false,
-  "paylasildi": false,
-  "media_id": null
+  "onay": true,
+  "paylasildi": true,
+  "media_id": "18122633345012363"
  },
  {
   "id": "2026-12-12_1300",
@@ -523,9 +523,9 @@
    "sozunasli/hafta-2026-12-07/cmt_ogle_hikaye.jpg"
   ],
   "kaynaklar": [],
-  "onay": false,
-  "paylasildi": false,
-  "media_id": null
+  "onay": true,
+  "paylasildi": true,
+  "media_id": "17994177684119818"
  },
  {
   "id": "2026-12-12_1930",
