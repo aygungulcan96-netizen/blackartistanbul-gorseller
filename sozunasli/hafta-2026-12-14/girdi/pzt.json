@@ -1,0 +1,119 @@
+{
+ "id": "pzt",
+ "no": "031",
+ "kelime": "tebeşir",
+ "tur": "isim · yazı tahtası kalemi<style>.word{font-size:215px;letter-spacing:-3px}</style>",
+ "eski": "tabāşīr",
+ "dil1": "FARSÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Tahtaya yazı yazan bu beyaz çubuğun adı, uzak bir yoldan geliyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "pzt_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Farsçadan",
+   "metin": "Türkçeye Farsça <em>tabāşīr</em>'den geçti.",
+   "not": "1501'de “tebāşir”, 1680'de “tebeşir” biçimiyle kayıtlı."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_3",
+   "etiket": "DAHA GERİSİ",
+   "sayfa": "3 / 5",
+   "baslik": "Hint izi",
+   "metin": "Kaynaklar kelimeyi Sanskritçe <em>tvakṣīrā</em>'ya bağlar.",
+   "not": "Bu kelime “şeker kamışı özü” olarak açıklanır."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_4",
+   "etiket": "YOLCULUK",
+   "sayfa": "4 / 5",
+   "baslik": "Hindistan'dan sınıfa",
+   "metin": "Sanskritçeden Farsçaya, Farsçadan <em>Türkçeye</em>.",
+   "not": "Bu hafta: Sanskritçeden Fransızcaya yedi yolculuk."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, Farsça",
+   "metin": "<em>Tebeşir</em>, Farsça <em>tabāşīr</em>'den geliyor.",
+   "not": "Kara tahta mı, beyaz tahta mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "pzt_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Fındık</i> adını hangi bölgeden alıyor?",
+   "secenekler": [
+    [
+     "A",
+     "Karadeniz"
+    ],
+    [
+     "B",
+     "Akdeniz"
+    ],
+    [
+     "C",
+     "Ege"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "fındık"
+  },
+  {
+   "tip": "soru",
+   "ad": "pzt_aksam",
+   "etiket": "HANGİSİ TÜRKÇE?",
+   "sayfa": "",
+   "baslik": "Yalnızca biri Türkçe",
+   "metin": "Üçü de evde. Hangisi aslen Türkçe?",
+   "secenekler": [
+    [
+     "A",
+     "kibrit"
+    ],
+    [
+     "B",
+     "kaymak"
+    ],
+    [
+     "C",
+     "sabun"
+    ]
+   ]
+  },
+  {
+   "tip": "story",
+   "ad": "pzt_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Tebeşir</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Farsça"
+    ],
+    [
+     "B",
+     "Fransızca"
+    ],
+    [
+     "C",
+     "Yunanca"
+    ]
+   ],
+   "alt": "Tebeşirin hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

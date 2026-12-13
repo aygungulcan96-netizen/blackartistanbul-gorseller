@@ -1,0 +1,123 @@
+{
+ "id": "cmt",
+ "no": "036",
+ "kelime": "kanarya",
+ "tur": "isim · ötücü kuş<style>.word{font-size:210px;letter-spacing:-3px}</style>",
+ "eski": "canario",
+ "dil1": "İSPANYOLCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Sarı, ötücü bir kuş; adının ardında ise bir köpek olabilir.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cmt_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Adalardan",
+   "metin": "Kuş adını <em>Kanarya Adaları</em>'ndan aldı: İspanyolca <em>canario</em>.",
+   "not": "Yani kuş adalara değil, adalar kuşa ad verdi."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_3",
+   "etiket": "ADALAR",
+   "sayfa": "3 / 5",
+   "baslik": "Köpek adaları?",
+   "metin": "Latince <em>Canaria</em>, <em>canis</em> “köpek” kelimesine bağlanır.",
+   "not": "Plinius'a dayanan rivayete göre adalarda iri köpekler varmış."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_4",
+   "etiket": "BAŞKA GÖRÜŞ",
+   "sayfa": "4 / 5",
+   "baslik": "Kesin değil",
+   "metin": "Bazı kaynaklar adı adalarda yaşayan bir <em>halkın</em> adına bağlar.",
+   "not": "Adaların adı tartışmalı; kuşunki değil."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, köpek",
+   "metin": "Adaların adı Latince <em>canis</em> “köpek”e bağlanır.",
+   "not": "Evde kuş besler misiniz?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Dantel</i>'in Fransızca aslında hangi kelime saklı?",
+   "secenekler": [
+    [
+     "A",
+     "Diş"
+    ],
+    [
+     "B",
+     "Örümcek"
+    ],
+    [
+     "C",
+     "Yaprak"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "dantel"
+  },
+  {
+   "tip": "soru",
+   "ad": "cmt_aksam",
+   "etiket": "HAFTANIN BÜYÜK QUIZ'İ",
+   "sayfa": "",
+   "baslik": "Biri öz Türkçe",
+   "metin": "Bu haftanın kelimelerinden hangisi?",
+   "secenekler": [
+    [
+     "A",
+     "lahana"
+    ],
+    [
+     "B",
+     "kaplumbağa"
+    ],
+    [
+     "C",
+     "tarçın"
+    ],
+    [
+     "D",
+     "ıstakoz"
+    ]
+   ]
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Kanarya</i> kuşu adını nereden alıyor?",
+   "secenekler": [
+    [
+     "A",
+     "Adalardan"
+    ],
+    [
+     "B",
+     "Sesinden"
+    ],
+    [
+     "C",
+     "Renginden"
+    ]
+   ],
+   "alt": "Kanaryanın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

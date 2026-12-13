@@ -81,7 +81,14 @@
     "silm",
     "humma",
     "stube",
-    "izbe"
+    "izbe",
+    "kerpiç",
+    "başmak",
+    "şoför",
+    "ders",
+    "medrese",
+    "müderris",
+    "tedris"
   ],
   "planlandi": [
     {
@@ -430,6 +437,91 @@
       "tur": "carousel",
       "no": "031",
       "not": "13 Aralık 13:00 hikâyesinde duyurulacak: 'Tebeşir Türkçeye hangi dilden geldi? A) Fransızca B) Farsça C) Yunanca'. Doğru cevap B (Farsça tabāşīr; daha gerisi Sanskritçe tvakṣīrā 'şeker kamışı özü' olarak verilir; Türkçede Câmi-ül Fürs 1501 'tebāşir', Meninski 1680 'tebeşir'). Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://www.nisanyansozluk.com/kelime/tebe%C5%9Fir , https://www.etimolojiturkce.com/kelime/tebe%C5%9Fir/"
+    },
+    {
+      "kelime": "fındık",
+      "tarih": "2026-12-15",
+      "tur": "carousel",
+      "no": "032"
+    },
+    {
+      "kelime": "kaplumbağa",
+      "tarih": "2026-12-16",
+      "tur": "carousel",
+      "no": "033"
+    },
+    {
+      "kelime": "satranç",
+      "tarih": "2026-12-17",
+      "tur": "carousel",
+      "no": "034"
+    },
+    {
+      "kelime": "defter",
+      "tarih": "2026-12-18",
+      "tur": "carousel",
+      "no": "035"
+    },
+    {
+      "kelime": "kanarya",
+      "tarih": "2026-12-19",
+      "tur": "carousel",
+      "no": "036"
+    },
+    {
+      "kelime": "dantel",
+      "tarih": "2026-12-20",
+      "tur": "carousel",
+      "no": "037"
+    },
+    {
+      "kelime": "lahana",
+      "tarih": "2026-12-14",
+      "tur": "reels",
+      "no": "R30"
+    },
+    {
+      "kelime": "zencefil",
+      "tarih": "2026-12-15",
+      "tur": "reels",
+      "no": "R31"
+    },
+    {
+      "kelime": "takvim",
+      "tarih": "2026-12-16",
+      "tur": "reels",
+      "no": "R32"
+    },
+    {
+      "kelime": "tarçın",
+      "tarih": "2026-12-17",
+      "tur": "reels",
+      "no": "R33"
+    },
+    {
+      "kelime": "mürekkep",
+      "tarih": "2026-12-18",
+      "tur": "reels",
+      "no": "R34"
+    },
+    {
+      "kelime": "ıstakoz",
+      "tarih": "2026-12-19",
+      "tur": "reels",
+      "no": "R35"
+    },
+    {
+      "kelime": "bilezik",
+      "tarih": "2026-12-20",
+      "tur": "reels",
+      "no": "R36"
+    },
+    {
+      "kelime": "kiraz",
+      "tarih": "2026-12-21",
+      "tur": "carousel",
+      "no": "038",
+      "not": "20 Aralık 13:00 hikâyesinde duyurulacak: 'Kiraz Türkçeye hangi dilden geldi? A) Yunanca B) Farsça C) Arapça'. Doğru cevap A (Yunanca kerásion 'kiraz', Eski Yunanca kérasos 'kiraz ağacı'nın küçültmesi; Giresun'un eski adı Kerasus'un kirazdan geldiği rivayet edilir, başka açıklamalar da var). Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://kureansiklopedi.com/tr/detay/kiraz-748900 , https://en.wiktionary.com/wiki/%CE%BA%CE%B5%CF%81%CE%AC%CF%83%CE%B9 , https://islamansiklopedisi.org.tr/giresun"
     }
   ],
   "havuz": []

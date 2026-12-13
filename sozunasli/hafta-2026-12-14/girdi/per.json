@@ -1,0 +1,107 @@
+{
+ "id": "per",
+ "no": "034",
+ "kelime": "satranç",
+ "tur": "isim · tahta oyunu<style>.word{font-size:215px;letter-spacing:-3px}</style>",
+ "eski": "caturaṅga",
+ "dil1": "SANSKRİTÇE",
+ "dil2": "TÜRKÇE",
+ "teaser": "Dünyanın en eski oyunlarından birinin adı, bir ordudan.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "per_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Dört unsur",
+   "metin": "Sanskritçe <em>caturaṅga</em>: “dört unsurlu”, yani ordu.",
+   "not": "Filler, atlar, savaş arabaları, piyadeler: ordunun dört kolu."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_3",
+   "etiket": "YOLCULUK",
+   "sayfa": "3 / 5",
+   "baslik": "Hindistan'dan batıya",
+   "metin": "Farsçada <em>çatrang</em>, Arapçada <em>şatranc</em>.",
+   "not": "Türkçeye bu yoldan geldi."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Avrupa'da şah",
+   "metin": "İtalyanca <em>scacchi</em>, Almanca <em>Schach</em>: Farsça şah'tan.",
+   "not": "İspanyolca ajedrez ise Arapça eş-şatranc'tan."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, Sanskritçe",
+   "metin": "<em>Satranç</em>, Sanskritçe <em>caturaṅga</em> “dört unsurlu ordu”dan.",
+   "not": "Satranç mı, tavla mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Defter</i> ilk olarak neydi?",
+   "secenekler": [
+    [
+     "A",
+     "İşlenmiş deri"
+    ],
+    [
+     "B",
+     "Papirüs"
+    ],
+    [
+     "C",
+     "Taş tablet"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "defter"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_aksam",
+   "etiket": "DEYİMİN ASLI",
+   "sayfa": "",
+   "baslik": "Dut yemiş bülbüle dönmek",
+   "metin": "Anlamı: <em>susup kalmak</em>, diyecek söz bulamamak.",
+   "not": "Kökeni kesin değil; halk arasında bülbülün dut yiyince ötemediği anlatılır.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Caturaṅga</i>'nın dört unsuru neydi?",
+   "secenekler": [
+    [
+     "A",
+     "Ordunun kolları"
+    ],
+    [
+     "B",
+     "Mevsimler"
+    ],
+    [
+     "C",
+     "Yönler"
+    ]
+   ],
+   "alt": "Satrancın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

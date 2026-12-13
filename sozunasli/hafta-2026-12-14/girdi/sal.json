@@ -1,0 +1,107 @@
+{
+ "id": "sal",
+ "no": "032",
+ "kelime": "fındık",
+ "tur": "isim · sert kabuklu yemiş",
+ "eski": "pontikón",
+ "dil1": "YUNANCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Karadeniz'in simgesi; adı da Karadeniz'den, ama Yunanca.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "sal_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Pontus yemişi",
+   "metin": "Yunanca <em>(káryon) pontikón</em>: “Pontus'a ait yemiş”.",
+   "not": "Pontus, Karadeniz'in güney kıyılarının eski adı."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_3",
+   "etiket": "YOLCULUK",
+   "sayfa": "3 / 5",
+   "baslik": "Farsçadan Arapçaya",
+   "metin": "Orta Farsçada <em>pondik</em>, Arapçada <em>bunduq, funduq</em>.",
+   "not": "Türkçeye Arapçadan geçti."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Fındık ve tüfek",
+   "metin": "Arapça <em>bunduq</em>, fındık biçimli küçük taş ve saçmaların da adı oldu.",
+   "not": "Arapçada tüfeğe bunduqiyya denmesi buradan."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, Karadeniz",
+   "metin": "<em>Fındık</em>, “Pontus yemişi”; Pontus da Karadeniz kıyısı.",
+   "not": "Fındık mı, fıstık mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Kaplumbağa</i>'nın adında hangi hayvan saklı?",
+   "secenekler": [
+    [
+     "A",
+     "Kurbağa"
+    ],
+    [
+     "B",
+     "Balık"
+    ],
+    [
+     "C",
+     "Yılan"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "<span style=\"font-size:150px\">kaplumbağa</span>"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_aksam",
+   "etiket": "GÖÇMEN KELİMELER",
+   "sayfa": "",
+   "baslik": "Türk dillerinden Rusçaya",
+   "metin": "<em>kerpiç</em> ⟶ <i>kirpich</i> (tuğla)<br><em>başmak</em> ⟶ <i>bashmak</i> (ayakkabı)<br><em>baş</em> ⟶ <i>bashka</i> (kafa)",
+   "not": "Üçü de Türk dillerinden Rusçaya geçmiş kelimeler.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Fındık</i>'ın adı hangi bölgeden?",
+   "secenekler": [
+    [
+     "A",
+     "Karadeniz (Pontus)"
+    ],
+    [
+     "B",
+     "Kafkasya"
+    ],
+    [
+     "C",
+     "İç Anadolu"
+    ]
+   ],
+   "alt": "Fındığın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "cum",
+ "no": "035",
+ "kelime": "defter",
+ "tur": "isim · yazı kâğıtları",
+ "eski": "diphthéra",
+ "dil1": "YUNANCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Okul çantasının vazgeçilmezi, adını bir hayvan postundan alıyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cum_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "İşlenmiş deri",
+   "metin": "Yunanca <em>diphthéra</em>: “tabaklanmış deri”.",
+   "not": "Kâğıttan önce yazı için işlenmiş deri kullanılırdı."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_3",
+   "etiket": "YOLCULUK",
+   "sayfa": "3 / 5",
+   "baslik": "İran yoluyla",
+   "metin": "Kelime İran yoluyla Arapçaya, oradan <em>Türkçeye</em> geçti.",
+   "not": "Farsça ve Arapça biçimi: daftar."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Deriden kâğıda",
+   "metin": "Malzeme değişti, ad kaldı: bugün <em>defter</em> kâğıttan.",
+   "not": "Yunanca kelimenin kendi kökeni ise tam bilinmiyor."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, deri",
+   "metin": "<em>Defter</em>, Yunanca <em>diphthéra</em> “işlenmiş deri”den.",
+   "not": "Çizgili mi, kareli mi?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Kanarya Adaları</i>'nın adının hangi hayvandan geldiği söylenir?",
+   "secenekler": [
+    [
+     "A",
+     "Kanarya kuşu"
+    ],
+    [
+     "B",
+     "Köpek"
+    ],
+    [
+     "C",
+     "Fok"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "kanarya"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_aksam",
+   "etiket": "AYNI KÖKTEN",
+   "sayfa": "",
+   "baslik": "Tek kök: d-r-s",
+   "metin": "<em>ders, medrese,<br>müderris, tedris</em>",
+   "not": "Arapça d-r-s kökü “okumak, öğrenmek” demek. Medrese “ders yeri”, müderris “ders veren”.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Defter</i>'in Yunanca aslı ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "İşlenmiş deri"
+    ],
+    [
+     "B",
+     "Yaprak"
+    ],
+    [
+     "C",
+     "Kamış"
+    ]
+   ],
+   "alt": "Defterin hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

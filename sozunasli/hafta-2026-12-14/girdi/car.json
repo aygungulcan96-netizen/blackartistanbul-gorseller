@@ -1,0 +1,107 @@
+{
+ "id": "car",
+ "no": "033",
+ "kelime": "kaplumbağa",
+ "tur": "isim · sürüngen<style>.word{font-size:150px;letter-spacing:-3px}</style>",
+ "eski": "kaplu baka",
+ "dil1": "ESKİ TÜRKÇE",
+ "dil2": "TÜRKÇE",
+ "teaser": "Evini sırtında taşıyan hayvanın adı, aslında bir benzetme.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "car_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "İki kelime",
+   "metin": "<em>kaplu</em> “kaplı, kabuklu” + <em>baka</em>.",
+   "not": "Eski Türkçede baka “kurbağa” demekti."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_3",
+   "etiket": "BENZETME",
+   "sayfa": "3 / 5",
+   "baslik": "Kabuklu kurbağa",
+   "metin": "Yani kaplumbağa: “<em>kaplı bağa</em>”.",
+   "not": "Kurbağa da aynı kelimeden: kuru baka, “çıplak bağa”."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Bağa gözlük",
+   "metin": "<em>Bağa</em>, 14. yüzyıldan beri kaplumbağa kabuğu anlamında da kullanılıyor.",
+   "not": "Bağa tarak, bağa çerçeve: kabuktan yapılan eşyalar."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, kurbağa",
+   "metin": "<em>Kaplumbağa</em>, “kaplı bağa”; bağa eskiden kurbağa demekti.",
+   "not": "Kaplumbağayı en son nerede gördünüz?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "car_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Satranç</i>'ın kökü hangi dilde?",
+   "secenekler": [
+    [
+     "A",
+     "Arapça"
+    ],
+    [
+     "B",
+     "Sanskritçe"
+    ],
+    [
+     "C",
+     "Yunanca"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "satranç"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_aksam",
+   "etiket": "YANLIŞ BİLİNENLER",
+   "sayfa": "",
+   "baslik": "Şöför mü, şoför mü?",
+   "metin": "Doğrusu <em>şoför</em>.<br>Fransızca <i>chauffeur</i>: “ateşçi”.",
+   "not": "Fransızca chauffer “ısıtmak” fiilinden. İlk otomobiller buharla çalışıyordu; sürücüye ateşçi adı böyle verildi.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "car_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Kaplumbağa</i>'daki <i>baka</i> ne demekti?",
+   "secenekler": [
+    [
+     "A",
+     "Kurbağa"
+    ],
+    [
+     "B",
+     "Kabuk"
+    ],
+    [
+     "C",
+     "Yavaş"
+    ]
+   ],
+   "alt": "Kaplumbağanın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

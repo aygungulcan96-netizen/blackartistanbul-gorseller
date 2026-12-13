@@ -1,0 +1,106 @@
+{
+ "id": "paz",
+ "no": "037",
+ "kelime": "dantel",
+ "tur": "isim · ince delikli örgü",
+ "eski": "dentelle",
+ "dil1": "FRANSIZCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "İncecik, delikli bir örgü; adının içinde bir diş saklı.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "paz_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Küçük diş",
+   "metin": "Fransızca <em>dentelle</em>: <em>dent</em> “diş” + küçültme eki.",
+   "not": "Daha gerisi Latince dens, “diş”."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_3",
+   "etiket": "NEDEN DİŞ?",
+   "sayfa": "3 / 5",
+   "baslik": "Diş diş motifler",
+   "metin": "Adını <em>diş benzeri</em> ince motiflerinden aldığı açıklanır."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_4",
+   "etiket": "ESKİ KAYIT",
+   "sayfa": "4 / 5",
+   "baslik": "Önce “dantela”",
+   "metin": "Türkçede önce <em>dantela</em>, sonra <em>dantel</em> biçimiyle kayıtlı.",
+   "not": "Bilinen ilk kaydı 1892 tarihli bir terim sözlüğünde."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, diş",
+   "metin": "<em>Dantel</em>, Fransızca <em>dentelle</em> “küçük diş”ten.",
+   "not": "Yarın yeni hafta, yeni kelimeler. Takipte kal.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Kiraz</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Yunanca"
+    ],
+    [
+     "B",
+     "Farsça"
+    ],
+    [
+     "C",
+     "Arapça"
+    ]
+   ],
+   "alt": "Cevap pazartesi sabahı, yeni gönderide.",
+   "kelime": "kiraz"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_aksam",
+   "etiket": "HAFTANIN ÖZETİ",
+   "sayfa": "14 – 20 ARALIK",
+   "baslik": "Bu haftanın 14 kelimesi",
+   "metin": "<div style=\"display:grid;grid-template-columns:1fr 1fr;column-gap:40px;font-size:34px;line-height:1.55\"><div><em>tebeşir</em> Farsça<br><em>fındık</em> Yunanca<br><em>kaplumbağa</em> Türkçe<br><em>satranç</em> Sanskritçe<br><em>defter</em> Yunanca<br><em>kanarya</em> İspanyolca<br><em>dantel</em> Fransızca</div><div><em>lahana</em> Yunanca<br><em>zencefil</em> Sanskritçe<br><em>takvim</em> Arapça<br><em>tarçın</em> Farsça<br><em>mürekkep</em> Arapça<br><em>ıstakoz</em> Yunanca<br><em>bilezik</em> Türkçe</div></div>",
+   "not": "Hangisi seni en çok şaşırttı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Dentelle</i>'deki <i>dent</i> ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Diş"
+    ],
+    [
+     "B",
+     "İplik"
+    ],
+    [
+     "C",
+     "Delik"
+    ]
+   ],
+   "alt": "Dantelin hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}
