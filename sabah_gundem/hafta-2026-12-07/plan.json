@@ -86,8 +86,8 @@
         "https://en.wikipedia.org/wiki/O%C4%9Fuz_Atay"
       ],
       "onay": true,
-      "paylasildi": false,
-      "media_id": null,
+      "paylasildi": true,
+      "media_id": "17958296376319099",
       "hikaye_paylasildi": false
     }
   ]
