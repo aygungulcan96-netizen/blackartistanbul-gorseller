@@ -72,8 +72,8 @@
         "https://www.fox4news.com/news/on-this-day-in-history-december-19-1843-charles-dickens-publishes-a-christmas-carol"
       ],
       "onay": true,
-      "paylasildi": false,
-      "media_id": null,
+      "paylasildi": true,
+      "media_id": "18082744100424350",
       "hikaye_paylasildi": false
     },
     {
