@@ -85,8 +85,8 @@
         "https://frpnet.net/haberler/edebiyat-haberleri/43-uluslararasi-istanbul-kitap-fuari-2026-basladi"
       ],
       "onay": true,
-      "paylasildi": false,
-      "media_id": null,
+      "paylasildi": true,
+      "media_id": "18142594276733140",
       "hikaye_paylasildi": false
     }
   ]
