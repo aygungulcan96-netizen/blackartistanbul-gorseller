@@ -10,7 +10,7 @@
         "https://nobelprize.org/prizes/literature/2003",
         "https://en.wikipedia.org/wiki/J._M._Coetzee"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -22,7 +22,7 @@
       "kaynaklar": [
         "https://www.nobelprize.org/prizes/literature/1969/beckett/facts"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -34,7 +34,7 @@
       "kaynaklar": [
         "https://islamansiklopedisi.org.tr/mehmed-rauf"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -46,7 +46,7 @@
       "kaynaklar": [
         "https://en.wikipedia.org/wiki/Tevfik_Fikret"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -59,7 +59,7 @@
         "https://www.aucegypt.edu/media/media-releases/auc-press-announces-mohammed-jebaiti-winner-2026-naguib-mahfouz-medal",
         "https://arablit.substack.com/p/december-2026-end-of-year-prizes"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -71,7 +71,7 @@
       "kaynaklar": [
         "https://artigercek.com/kultur-sanat/ceyran-donus-yuzlesmeyi-mumkun-kiliyor-353996h"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -83,7 +83,7 @@
       "kaynaklar": [
         "https://www.ntv.com.tr/turkiye/mehmet-akif-ersoy-olum-yildonumunde-aniliyor-mehmet-akif-ersoy-kimdir-ne-zaman-oldu,q-pG6B03hUOabsBKA3Y9KA"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
