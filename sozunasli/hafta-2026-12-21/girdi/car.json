@@ -1,0 +1,107 @@
+{
+ "id": "car",
+ "no": "040",
+ "kelime": "ütü",
+ "tur": "isim · giysi düzeltme aleti",
+ "eski": "ütüg",
+ "dil1": "ESKİ TÜRKÇE",
+ "dil2": "TÜRKÇE",
+ "teaser": "Her evde var; adı bin yıllık bir Türkçe fiilden.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "car_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Ateşe tutmak",
+   "metin": "Eski Türkçe <em>üt-</em>: “ateşe tutmak, alazlamak”.",
+   "not": "Fiile +g eki gelince ütüg oldu; sonra g düştü."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_3",
+   "etiket": "KAŞGARLI",
+   "sayfa": "3 / 5",
+   "baslik": "Bin yıl önce",
+   "metin": "<em>Divanü Lügati't-Türk</em> (1070'ler) ütüg'ü anlatır.",
+   "not": "Isıtılıp giysiye bastırılan, kırışıkları gideren bir demir."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Ol tonug ütidi",
+   "metin": "Kaşgarlı'nın örneği: “O, <em>giysiyi</em> ütüledi.”",
+   "not": "Ton, Eski Türkçede “giysi” demekti."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, Türkçe",
+   "metin": "<em>Ütü</em>, Eski Türkçe <em>üt-</em> fiilinden.",
+   "not": "Ütü yapmayı sever misiniz?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "car_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Ananas</i>'ın adı hangi kıtadan?",
+   "secenekler": [
+    [
+     "A",
+     "Afrika"
+    ],
+    [
+     "B",
+     "Asya"
+    ],
+    [
+     "C",
+     "Güney Amerika"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "ananas"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_aksam",
+   "etiket": "YANLIŞ BİLİNENLER",
+   "sayfa": "",
+   "baslik": "Herkez mi, herkes mi?",
+   "metin": "Doğrusu <em>herkes</em>.<br>Farsça <i>her</i> + <i>kes</i> “kişi”.",
+   "not": "Yani “her kişi”. Kelimede z yok; herkez yazımı yanlış.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "car_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Ütü</i> hangi fiilden geliyor?",
+   "secenekler": [
+    [
+     "A",
+     "üt- “ateşe tutmak”"
+    ],
+    [
+     "B",
+     "üz- “koparmak”"
+    ],
+    [
+     "C",
+     "öt- “ses çıkarmak”"
+    ]
+   ],
+   "alt": "Ütünün hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

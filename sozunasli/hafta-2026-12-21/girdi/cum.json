@@ -1,0 +1,107 @@
+{
+ "id": "cum",
+ "no": "042",
+ "kelime": "konfeti",
+ "tur": "isim · renkli kâğıt parçaları<style>.word{font-size:215px;letter-spacing:-3px}</style>",
+ "eski": "confetti",
+ "dil1": "İTALYANCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kutlamaların renkli yağmuru; adı ise tatlı bir şeyden.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cum_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Bir şekerleme",
+   "metin": "İtalyanca <em>confetto</em>: “şekerleme, badem şekeri”.",
+   "not": "Çoğulu confetti; kökü Latince confectum “hazırlanmış”."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_3",
+   "etiket": "KARNAVAL",
+   "sayfa": "3 / 5",
+   "baslik": "Şekerden kâğıda",
+   "metin": "Karnavalda önce gerçek <em>şekerler</em> atılırdı.",
+   "not": "Sonra alçı topakları; 19. yüzyılda da kâğıt parçaları."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_4",
+   "etiket": "YOLCULUK",
+   "sayfa": "4 / 5",
+   "baslik": "İngilizce üzerinden",
+   "metin": "Türkçeye İngilizce <em>confetti</em>'den geçti.",
+   "not": "Konfeksiyon da aynı Latince kökten."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, şekerleme",
+   "metin": "<em>Konfeti</em>, İtalyanca <em>confetto</em> “şekerleme”den.",
+   "not": "Yılbaşında konfeti var mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Hırka</i>'nın Arapça aslı ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Bez parçası"
+    ],
+    [
+     "B",
+     "Sıcak"
+    ],
+    [
+     "C",
+     "Yün"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "hırka"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_aksam",
+   "etiket": "AYNI KÖKTEN",
+   "sayfa": "",
+   "baslik": "Tek kök: b-d-l",
+   "metin": "<em>bedel, tebdil,<br>mübadele, aptal</em>",
+   "not": "Arapça b-d-l kökü “yerine koymak, değiştirmek”. Aptal, abdal'dan: gezgin dervişlerin adıydı.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Confetto</i> İtalyancada ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Şekerleme"
+    ],
+    [
+     "B",
+     "Kâğıt"
+    ],
+    [
+     "C",
+     "Bayram"
+    ]
+   ],
+   "alt": "Konfetinin hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

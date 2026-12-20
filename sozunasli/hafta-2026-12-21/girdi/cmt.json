@@ -1,0 +1,123 @@
+{
+ "id": "cmt",
+ "no": "043",
+ "kelime": "hırka",
+ "tur": "isim · önü açık örgü giysi",
+ "eski": "ḫirqa",
+ "dil1": "ARAPÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kışın omuzdaki sıcaklık; adı ise yırtık bir bezden.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cmt_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Bez parçası",
+   "metin": "Arapça <em>ḫirqa</em>: “bez parçası, yama”.",
+   "not": "Kökü ḫ-r-q, “yırtmak, delmek”."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_3",
+   "etiket": "DERVİŞ",
+   "sayfa": "3 / 5",
+   "baslik": "Yamalı giysi",
+   "metin": "Dervişlerin giydiği <em>yamalı</em> eski giysinin adıydı.",
+   "not": "Mavi hırkalar yol tozunu gizlerdi; sûfilere “ezrakpûş” denirdi."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Hırka-i Saâdet",
+   "metin": "Topkapı Sarayı'nda saklanan <em>Hırka-i Saâdet</em>, Hz. Peygamber'e atfedilir.",
+   "not": "Hırka-i Şerif ise Fatih'teki camiye adını verir."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, bez parçası",
+   "metin": "<em>Hırka</em>, Arapça <em>ḫirqa</em> “bez parçası”ndan.",
+   "not": "Hırka mı, kazak mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Şampanya</i> adını nereden alıyor?",
+   "secenekler": [
+    [
+     "A",
+     "Bir üzümden"
+    ],
+    [
+     "B",
+     "Bir bölgeden"
+    ],
+    [
+     "C",
+     "Bir keşişten"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "<span style=\"font-size:170px\">şampanya</span>"
+  },
+  {
+   "tip": "soru",
+   "ad": "cmt_aksam",
+   "etiket": "HAFTANIN BÜYÜK QUIZ'İ",
+   "sayfa": "",
+   "baslik": "Biri öz Türkçe",
+   "metin": "Bu haftanın kelimelerinden hangisi?",
+   "secenekler": [
+    [
+     "A",
+     "tavla"
+    ],
+    [
+     "B",
+     "ütü"
+    ],
+    [
+     "C",
+     "biber"
+    ],
+    [
+     "D",
+     "robot"
+    ]
+   ]
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Hırka</i> eskiden kimin giysisiydi?",
+   "secenekler": [
+    [
+     "A",
+     "Dervişlerin"
+    ],
+    [
+     "B",
+     "Askerlerin"
+    ],
+    [
+     "C",
+     "Denizcilerin"
+    ]
+   ],
+   "alt": "Hırkanın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "paz",
+ "no": "044",
+ "kelime": "şampanya",
+ "tur": "isim · köpüklü şarap<style>.word{font-size:180px;letter-spacing:-3px}</style>",
+ "eski": "champagne",
+ "dil1": "FRANSIZCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Yılbaşı masasının köpüklü içkisi; adı bir ovadan.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "paz_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Bir bölge",
+   "metin": "Fransızca <em>champagne</em>: adını <em>Champagne</em> bölgesinden alır.",
+   "not": "Bölge Fransa'nın kuzeydoğusunda."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_3",
+   "etiket": "BÖLGE",
+   "sayfa": "3 / 5",
+   "baslik": "Ova, düzlük",
+   "metin": "Bölgenin adı Latince <em>campania</em>: “ova, düz arazi”.",
+   "not": "Kökü Latince campus, “tarla, ova”."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_4",
+   "etiket": "AİLE",
+   "sayfa": "4 / 5",
+   "baslik": "Kampanya da kardeş",
+   "metin": "<em>Kampanya</em> ve İtalya'daki <em>Campania</em> da aynı kökten.",
+   "not": "Türkçede 1887'de Araba Sevdası'nda geçer."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, bir bölgeden",
+   "metin": "<em>Şampanya</em>, Fransa'daki <em>Champagne</em> bölgesinin adı.",
+   "not": "Yarın yeni hafta, yeni kelimeler. Takipte kal.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Nar</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Arapça"
+    ],
+    [
+     "B",
+     "Farsça"
+    ],
+    [
+     "C",
+     "Yunanca"
+    ]
+   ],
+   "alt": "Cevap pazartesi sabahı, yeni gönderide.",
+   "kelime": "nar"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_aksam",
+   "etiket": "HAFTANIN ÖZETİ",
+   "sayfa": "21 – 27 ARALIK",
+   "baslik": "Bu haftanın 14 kelimesi",
+   "metin": "<div style=\"display:grid;grid-template-columns:1fr 1fr;column-gap:40px;font-size:34px;line-height:1.55\"><div><em>kiraz</em> Yunanca<br><em>robot</em> Çekçe<br><em>ütü</em> Türkçe<br><em>ananas</em> Tupi-Guarani<br><em>konfeti</em> İtalyanca<br><em>hırka</em> Arapça<br><em>şampanya</em> Fransızca</div><div><em>fırtına</em> Latince<br><em>biber</em> Sanskritçe<br><em>tersane</em> Arapça<br><em>tavla</em> Latince<br><em>pusula</em> İtalyanca<br><em>kurultay</em> Moğolca<br><em>hediye</em> Arapça</div></div>",
+   "not": "Hangisi seni en çok şaşırttı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Champagne</i> bölgesinin adı ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Ova, düzlük"
+    ],
+    [
+     "B",
+     "Üzüm bağı"
+    ],
+    [
+     "C",
+     "Köpük"
+    ]
+   ],
+   "alt": "Şampanyanın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

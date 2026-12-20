@@ -1,0 +1,107 @@
+{
+ "id": "sal",
+ "no": "039",
+ "kelime": "robot",
+ "tur": "isim · makine insan",
+ "eski": "robota",
+ "dil1": "ÇEKÇE",
+ "dil2": "TÜRKÇE",
+ "teaser": "Geleceğin kelimesi gibi duruyor; ama kökü angaryadan geliyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "sal_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Angarya",
+   "metin": "Çekçe <em>robota</em>: “angarya, zorunlu iş”.",
+   "not": "Eski Slavca rabota ile ilişkili."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_3",
+   "etiket": "TİYATRO",
+   "sayfa": "3 / 5",
+   "baslik": "1920: R.U.R.",
+   "metin": "Karel Čapek'in oyunu yapay işçilere <em>robot</em> adını verdi.",
+   "not": "Čapek, kelimeyi kardeşi Josef'in bulduğunu söyler."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_4",
+   "etiket": "TÜRKÇEDE",
+   "sayfa": "4 / 5",
+   "baslik": "1927'den beri",
+   "metin": "Oyunun Türkçe çevirisi <em>1927</em>'de yayımlandı.",
+   "not": "Kelime Batı dilleri üzerinden yerleşti."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, Çekçe",
+   "metin": "<em>Robot</em>, Çekçe <em>robota</em> “angarya”dan.",
+   "not": "Robot süpürgeniz var mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Ütü</i> kelimesinin kökü hangi dilde?",
+   "secenekler": [
+    [
+     "A",
+     "Fransızca"
+    ],
+    [
+     "B",
+     "Türkçe"
+    ],
+    [
+     "C",
+     "Farsça"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "ütü"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_aksam",
+   "etiket": "GÖÇMEN KELİMELER",
+   "sayfa": "",
+   "baslik": "Türk dillerinden Macarcaya",
+   "metin": "<em>arpa</em> ⟶ <i>árpa</i><br><em>öküz</em> ⟶ <i>ökör</i><br><em>deniz</em> ⟶ <i>tenger</i>",
+   "not": "Eski Ogur Türkçesinden geçtikleri için z yerine r var.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Robota</i> Çekçede ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Angarya, zorunlu iş"
+    ],
+    [
+     "B",
+     "Demir adam"
+    ],
+    [
+     "C",
+     "Makine"
+    ]
+   ],
+   "alt": "Robotun hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

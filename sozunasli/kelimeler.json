@@ -88,7 +88,19 @@
     "ders",
     "medrese",
     "müderris",
-    "tedris"
+    "tedris",
+    "kazan",
+    "tencere",
+    "tava",
+    "herkes",
+    "abdal",
+    "aptal",
+    "bedel",
+    "tebdil",
+    "mübadele",
+    "árpa",
+    "ökör",
+    "tenger"
   ],
   "planlandi": [
     {
@@ -522,6 +534,91 @@
       "tur": "carousel",
       "no": "038",
       "not": "20 Aralık 13:00 hikâyesinde duyurulacak: 'Kiraz Türkçeye hangi dilden geldi? A) Yunanca B) Farsça C) Arapça'. Doğru cevap A (Yunanca kerásion 'kiraz', Eski Yunanca kérasos 'kiraz ağacı'nın küçültmesi; Giresun'un eski adı Kerasus'un kirazdan geldiği rivayet edilir, başka açıklamalar da var). Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://kureansiklopedi.com/tr/detay/kiraz-748900 , https://en.wiktionary.com/wiki/%CE%BA%CE%B5%CF%81%CE%AC%CF%83%CE%B9 , https://islamansiklopedisi.org.tr/giresun"
+    },
+    {
+      "kelime": "robot",
+      "tarih": "2026-12-22",
+      "tur": "carousel",
+      "no": "039"
+    },
+    {
+      "kelime": "ütü",
+      "tarih": "2026-12-23",
+      "tur": "carousel",
+      "no": "040"
+    },
+    {
+      "kelime": "ananas",
+      "tarih": "2026-12-24",
+      "tur": "carousel",
+      "no": "041"
+    },
+    {
+      "kelime": "konfeti",
+      "tarih": "2026-12-25",
+      "tur": "carousel",
+      "no": "042"
+    },
+    {
+      "kelime": "hırka",
+      "tarih": "2026-12-26",
+      "tur": "carousel",
+      "no": "043"
+    },
+    {
+      "kelime": "şampanya",
+      "tarih": "2026-12-27",
+      "tur": "carousel",
+      "no": "044"
+    },
+    {
+      "kelime": "fırtına",
+      "tarih": "2026-12-21",
+      "tur": "reels",
+      "no": "R37"
+    },
+    {
+      "kelime": "biber",
+      "tarih": "2026-12-22",
+      "tur": "reels",
+      "no": "R38"
+    },
+    {
+      "kelime": "tersane",
+      "tarih": "2026-12-23",
+      "tur": "reels",
+      "no": "R39"
+    },
+    {
+      "kelime": "tavla",
+      "tarih": "2026-12-24",
+      "tur": "reels",
+      "no": "R40"
+    },
+    {
+      "kelime": "pusula",
+      "tarih": "2026-12-25",
+      "tur": "reels",
+      "no": "R41"
+    },
+    {
+      "kelime": "kurultay",
+      "tarih": "2026-12-26",
+      "tur": "reels",
+      "no": "R42"
+    },
+    {
+      "kelime": "hediye",
+      "tarih": "2026-12-27",
+      "tur": "reels",
+      "no": "R43"
+    },
+    {
+      "kelime": "nar",
+      "tarih": "2026-12-28",
+      "tur": "carousel",
+      "no": "045",
+      "not": "27 Aralık 13:00 hikâyesinde duyurulacak: 'Nar Türkçeye hangi dilden geldi? A) Arapça B) Farsça C) Yunanca'. Doğru cevap B (Farsça / Orta Farsça nār, anār; daha gerisi belirsiz). Yılbaşında kapı önünde nar kırma Türkiye'de yaygın, yeni sayılabilecek bir gelenek; eski bir Türk geleneği diye sunma (kapı önünde kırma özellikle Rum ve Ermeni geleneği olarak da anılır). Türkçede ilk kayıt tarihi doğrulanamadı, yazma. Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://kureansiklopedi.com/tr/detay/nar-748913 , https://kaikki.org/dictionary/Turkish/meaning/n/na/nar.html , https://yemek.com/yeni-yila-girerken-nar-kirmak/"
     }
   ],
   "havuz": []

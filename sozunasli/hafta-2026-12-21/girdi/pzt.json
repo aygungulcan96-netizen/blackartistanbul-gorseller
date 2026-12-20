@@ -1,0 +1,119 @@
+{
+ "id": "pzt",
+ "no": "038",
+ "kelime": "kiraz",
+ "tur": "isim · meyve",
+ "eski": "kerásion",
+ "dil1": "YUNANCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Yazın ilk meyvelerinden; adı Yunancadan geliyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "pzt_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Yunancadan",
+   "metin": "Yunanca <em>kerásion</em>: “kiraz”.",
+   "not": "Eski Yunanca kérasos “kiraz ağacı”nın küçültmesi."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_3",
+   "etiket": "GİRESUN",
+   "sayfa": "3 / 5",
+   "baslik": "Kerasus rivayeti",
+   "metin": "Giresun'un eski adı <em>Kerasus</em>'un kirazdan geldiği anlatılır.",
+   "not": "Başka açıklamalar da var; kesin değil."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Avrupa'da kiraz",
+   "metin": "İngilizce <em>cherry</em>, Fransızca <em>cerise</em>: aynı Yunanca kökten.",
+   "not": "Latince üzerinden Batı dillerine yayıldı."
+  },
+  {
+   "tip": "metin",
+   "ad": "pzt_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, Yunanca",
+   "metin": "<em>Kiraz</em>, Yunanca <em>kerásion</em>'dan geliyor.",
+   "not": "Kiraz mı, vişne mi?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "pzt_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Robot</i> kelimesi ilk hangi dilde doğdu?",
+   "secenekler": [
+    [
+     "A",
+     "İngilizce"
+    ],
+    [
+     "B",
+     "Çekçe"
+    ],
+    [
+     "C",
+     "Almanca"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "robot"
+  },
+  {
+   "tip": "soru",
+   "ad": "pzt_aksam",
+   "etiket": "HANGİSİ TÜRKÇE?",
+   "sayfa": "",
+   "baslik": "Yalnızca biri Türkçe",
+   "metin": "Üçü de mutfakta. Hangisi aslen Türkçe?",
+   "secenekler": [
+    [
+     "A",
+     "kazan"
+    ],
+    [
+     "B",
+     "tencere"
+    ],
+    [
+     "C",
+     "tava"
+    ]
+   ]
+  },
+  {
+   "tip": "story",
+   "ad": "pzt_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Kiraz</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Yunanca"
+    ],
+    [
+     "B",
+     "Arapça"
+    ],
+    [
+     "C",
+     "Farsça"
+    ]
+   ],
+   "alt": "Kirazın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

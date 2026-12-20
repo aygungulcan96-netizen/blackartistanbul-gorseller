@@ -1,0 +1,107 @@
+{
+ "id": "per",
+ "no": "041",
+ "kelime": "ananas",
+ "tur": "isim · tropik meyve",
+ "eski": "nanas",
+ "dil1": "TUPİ-GUARANİ",
+ "dil2": "TÜRKÇE",
+ "teaser": "Tropik bir meyve; adı Güney Amerika'nın yerli dillerinden.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "per_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Güney Amerika'dan",
+   "metin": "Tupi-Guarani dilinde <em>nanas</em>; Portekizcede <em>ananás</em> oldu.",
+   "not": "Anlamının “mükemmel meyve” olduğu söylenir."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_3",
+   "etiket": "YOLCULUK",
+   "sayfa": "3 / 5",
+   "baslik": "Fransızca üzerinden",
+   "metin": "Türkçeye Fransızca <em>ananas</em>'tan geçti.",
+   "not": "Türkçede 1892'den beri kayıtlı."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "İngilizler farklı",
+   "metin": "İngilizcede <em>pineapple</em>: önce “çam kozalağı” demekti.",
+   "not": "Meyveye bu ad 17. yüzyılda verildi."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: C, Güney Amerika",
+   "metin": "<em>Ananas</em>, Tupi-Guarani dilinden geliyor.",
+   "not": "Pizzada ananas: evet mi, hayır mı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Konfeti</i> aslında neydi?",
+   "secenekler": [
+    [
+     "A",
+     "Şekerleme"
+    ],
+    [
+     "B",
+     "Kâğıt"
+    ],
+    [
+     "C",
+     "Çiçek yaprağı"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "konfeti"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_aksam",
+   "etiket": "DEYİMİN ASLI",
+   "sayfa": "",
+   "baslik": "Kazan kaldırmak",
+   "metin": "Anlamı: <em>ayaklanmak</em>, isyan etmek.",
+   "not": "Yeniçerilerin isyan ederken kazanlarını devirdiği anlatılır; bazı tarihçiler bu anlatıya ihtiyatla yaklaşır.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Ananas</i> Türkçeye hangi dil üzerinden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Fransızca"
+    ],
+    [
+     "B",
+     "Arapça"
+    ],
+    [
+     "C",
+     "İngilizce"
+    ]
+   ],
+   "alt": "Ananasın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}
