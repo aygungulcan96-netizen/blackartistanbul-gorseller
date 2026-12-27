@@ -8,7 +8,7 @@
       "kaynaklar": [
         "https://www.haberturk.com/kultur-sanat/foto/haftanin-kitaplari-3937936"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -20,7 +20,7 @@
       "kaynaklar": [
         "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -32,7 +32,7 @@
       "kaynaklar": [
         "https://www.edebiyathaber.net/kitap-dunyasinda-yeni-trend-bulmaca-kitaplari-geri-dondu/"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -44,7 +44,7 @@
       "kaynaklar": [
         "https://en.wikipedia.org/wiki/Sevim_Burak"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -56,7 +56,7 @@
       "kaynaklar": [
         "https://en.wikipedia.org/wiki/J._D._Salinger"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -68,7 +68,7 @@
       "kaynaklar": [
         "https://islamansiklopedisi.org.tr/abdulhak-hamid-tarhan"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
@@ -80,7 +80,7 @@
       "kaynaklar": [
         "https://en.wikipedia.org/wiki/J._R._R._Tolkien"
       ],
-      "onay": false,
+      "onay": true,
       "paylasildi": false,
       "media_id": null,
       "hikaye_paylasildi": false
