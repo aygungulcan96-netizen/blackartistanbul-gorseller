@@ -1,0 +1,107 @@
+{
+ "id": "per",
+ "no": "048",
+ "kelime": "kut",
+ "tur": "isim · baht, uğur",
+ "eski": "ḳut",
+ "dil1": "ESKİ TÜRKÇE",
+ "dil2": "TÜRKÇE",
+ "teaser": "Bu gece herkes birbirini kutlayacak; kökünde bu kelime var.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "per_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Baht, mutluluk",
+   "metin": "Eski Türkçe <em>kut</em>: “baht, tanrısal lütuf, mutluluk”.",
+   "not": "Orhun Yazıtları'nda (8. yüzyıl) geçiyor."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_3",
+   "etiket": "AİLE",
+   "sayfa": "3 / 5",
+   "baslik": "Kutlu, kutsal…",
+   "metin": "<em>kutlu</em>: bahtı açık<br><em>kutsal, kutlamak</em>",
+   "not": "Sözlükler bu kelimeleri kut ile ilişkilendirir."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_4",
+   "etiket": "KAŞGARLI",
+   "sayfa": "4 / 5",
+   "baslik": "Bin yıl önce de",
+   "metin": "<em>Divanü Lügati't-Türk</em> (1073) de kut'u “şans, talih” diye anar.",
+   "not": "Kut, eski Türk devlet anlayışında da önemli bir kavramdı."
+  },
+  {
+   "tip": "metin",
+   "ad": "per_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, baht",
+   "metin": "<em>Kut</em>, Eski Türkçede “baht, mutluluk” demek.",
+   "not": "Yeni yılınız kutlu olsun!",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Makarna</i>'nın adı hangi ülkeden yola çıktı?",
+   "secenekler": [
+    [
+     "A",
+     "Çin"
+    ],
+    [
+     "B",
+     "İtalya"
+    ],
+    [
+     "C",
+     "Yunanistan"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "<span style=\"font-size:190px\">makarna</span>"
+  },
+  {
+   "tip": "metin",
+   "ad": "per_aksam",
+   "etiket": "DEYİMİN ASLI",
+   "sayfa": "",
+   "baslik": "Pabucu dama atılmak",
+   "metin": "Anlamı: <em>gözden düşmek</em>, ikinci plana itilmek.",
+   "not": "Esnaf teşkilatında kötü iş çıkaranın ayakkabısının dama atıldığı anlatılır; ayrıntılar kaynağa göre değişir.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "per_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Kut</i> Eski Türkçede ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Baht, mutluluk"
+    ],
+    [
+     "B",
+     "Toplantı"
+    ],
+    [
+     "C",
+     "Kale"
+    ]
+   ],
+   "alt": "Kutun hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

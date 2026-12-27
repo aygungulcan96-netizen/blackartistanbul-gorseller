@@ -1,0 +1,107 @@
+{
+ "id": "cum",
+ "no": "049",
+ "kelime": "makarna",
+ "tur": "isim · hamur işi<style>.word{font-size:210px;letter-spacing:-3px}</style>",
+ "eski": "maccheroni",
+ "dil1": "İTALYANCA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Yılın ilk günü, en tanıdık tabaklardan biri; adı güney İtalya'dan.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cum_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Güney İtalya'dan",
+   "metin": "İtalyanca <em>maccheroni</em>, Sicilyaca <em>maccarruna</em>.",
+   "not": "İlk biçimleri 14. yüzyılda güney İtalya ağızlarında görülür."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_3",
+   "etiket": "YOLCULUK",
+   "sayfa": "3 / 5",
+   "baslik": "Rumca üzerinden",
+   "metin": "Türkçeye Rumca <em>makarónia</em> yoluyla geçtiği belirtilir.",
+   "not": "Kaynaklar bu yolda tam birleşmiyor."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Kökü hâlâ belirsiz",
+   "metin": "İtalyanca kelimenin nereden geldiği <em>kesin değil</em>.",
+   "not": "Arapça kökenli olabileceğini öne sürenler de var."
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: B, İtalya",
+   "metin": "<em>Makarna</em>'nın adı İtalyanca <em>maccheroni</em>'den.",
+   "not": "Makarnayı en çok nasıl seversiniz?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Çarşaf</i>'ın Farsça aslı ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Gece örtüsü"
+    ],
+    [
+     "B",
+     "Dört köşe"
+    ],
+    [
+     "C",
+     "Beyaz bez"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "çarşaf"
+  },
+  {
+   "tip": "metin",
+   "ad": "cum_aksam",
+   "etiket": "AYNI KÖKTEN",
+   "sayfa": "",
+   "baslik": "Tek kök: ş-r-b",
+   "metin": "<em>şerbet, şarap,<br>şurup, meşrubat</em>",
+   "not": "Arapça ş-r-b kökü “içmek”. Hepsi içilen bir şeyin adı.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cum_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Makarna</i> Türkçeye hangi dil yoluyla geçti?",
+   "secenekler": [
+    [
+     "A",
+     "Rumca"
+    ],
+    [
+     "B",
+     "Fransızca"
+    ],
+    [
+     "C",
+     "Arapça"
+    ]
+   ],
+   "alt": "Makarnanın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

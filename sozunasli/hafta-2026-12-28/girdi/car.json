@@ -1,0 +1,115 @@
+{
+ "id": "car",
+ "no": "047",
+ "kelime": "kilit",
+ "tur": "isim · kapama aracı",
+ "eski": "kilīd",
+ "dil1": "FARSÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Kapıyı kapatan kelime, aslında onu açan şeyin adıydı.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "car_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Farsçadan",
+   "metin": "Farsça <em>kilīd</em>: “<em>anahtar</em>”.",
+   "not": "Evet: kilidin Farsça aslı anahtar demek."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_3",
+   "etiket": "YUNANCA",
+   "sayfa": "3 / 5",
+   "baslik": "Daha eski bir anahtar",
+   "metin": "Farsçaya Eski Yunanca <em>kleís</em> “anahtar”tan geçtiği düşünülüyor.",
+   "not": "Yunanca kleíō: “kapatmak”."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_4",
+   "etiket": "TÜRKÇEDE",
+   "sayfa": "4 / 5",
+   "baslik": "Yeni bir aile",
+   "metin": "Türkçe eklerle büyüdü: <em>kilitlemek, kilitli, asma kilit</em>.",
+   "not": "Kelime alındıktan sonra Türkçenin malı oldu."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, anahtar",
+   "metin": "<em>Kilit</em>'in Farsça aslı <em>kilīd</em>: “anahtar”.",
+   "not": "Anahtarınızı en son nerede kaybettiniz?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "car_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Kutlamak</i>'taki <i>kut</i> ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Baht, mutluluk"
+    ],
+    [
+     "B",
+     "Toplanmak"
+    ],
+    [
+     "C",
+     "Bağırmak"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "kut"
+  },
+  {
+   "tip": "story",
+   "ad": "car_ogle_hikaye_2",
+   "etiket": "SİZİN ORALARDA NASIL DENİR?",
+   "soru": "Ayçiçeği çekirdeğine sizin oralarda ne denir?",
+   "kelime": "<span style=\"font-size:170px\">çekirdek?</span>",
+   "alt": "Akşam 19:30 gönderisine memleketinle yaz.<br>Cevapları pazartesi adınla paylaşıyoruz."
+  },
+  {
+   "tip": "metin",
+   "ad": "car_aksam",
+   "etiket": "SİZİN ORALARDA NASIL DENİR?",
+   "sayfa": "",
+   "baslik": "Çekirdek mi, çiğdem mi?",
+   "metin": "Ayçiçeği çekirdeğine<br>sizin oralarda <em>ne denir</em>?",
+   "not": "Memleketinle birlikte yorumlara yaz; cevapları pazartesi hikâyede adınla paylaşıyoruz.",
+   "sag": "YORUMA YAZ ↓"
+  },
+  {
+   "tip": "story",
+   "ad": "car_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Kilit</i>'in Farsça aslı ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Kapı"
+    ],
+    [
+     "B",
+     "Anahtar"
+    ],
+    [
+     "C",
+     "Demir"
+    ]
+   ],
+   "alt": "Kilidin hikâyesi profilde ↑",
+   "dogru": "B"
+  }
+ ]
+}

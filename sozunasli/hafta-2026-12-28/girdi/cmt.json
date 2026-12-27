@@ -1,0 +1,123 @@
+{
+ "id": "cmt",
+ "no": "050",
+ "kelime": "çarşaf",
+ "tur": "isim · yatak örtüsü<style>.tur{margin-top:44px}</style>",
+ "eski": "çâder-şeb",
+ "dil1": "FARSÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Her gece üstünde uyuyoruz; adı da geceden geliyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "cmt_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Gece örtüsü",
+   "metin": "Farsça <em>çâder</em> “örtü” + <em>şeb</em> “gece”.",
+   "not": "Çâder-şeb zamanla çarşaf'a dönüştü."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_3",
+   "etiket": "İKİ ANLAM",
+   "sayfa": "3 / 5",
+   "baslik": "Yataktan sokağa",
+   "metin": "Önce yatak ya da yorgan örtüsüydü; sonra bir <em>dış giysinin</em> de adı oldu.",
+   "not": "Giysi olarak çarşaf, Tanzimat döneminde yaygınlaştı."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Şeb-i Arûs",
+   "metin": "<em>Şeb</em>, Şeb-i Arûs'taki “gece”.",
+   "not": "Şeb-i Arûs: “düğün gecesi”."
+  },
+  {
+   "tip": "metin",
+   "ad": "cmt_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, gece örtüsü",
+   "metin": "<em>Çarşaf</em>, Farsça <em>çâder-şeb</em> “gece örtüsü”nden.",
+   "not": "Çarşaf değiştirme günü hangi gün?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Patlıcan</i>'ın adının en eski izi nerede?",
+   "secenekler": [
+    [
+     "A",
+     "Hindistan"
+    ],
+    [
+     "B",
+     "Mısır"
+    ],
+    [
+     "C",
+     "Anadolu"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "<span style=\"font-size:190px\">patlıcan</span>"
+  },
+  {
+   "tip": "soru",
+   "ad": "cmt_aksam",
+   "etiket": "HAFTANIN BÜYÜK QUIZ'İ",
+   "sayfa": "",
+   "baslik": "Türkçeden dünyaya",
+   "metin": "Bu haftanın Reels kelimelerinden hangisi Türkçeden yola çıktı?",
+   "secenekler": [
+    [
+     "A",
+     "bere"
+    ],
+    [
+     "B",
+     "dümen"
+    ],
+    [
+     "C",
+     "bergamot"
+    ],
+    [
+     "D",
+     "kahkaha"
+    ]
+   ]
+  },
+  {
+   "tip": "story",
+   "ad": "cmt_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Çarşaf</i>'taki <i>şeb</i> ne demek?",
+   "secenekler": [
+    [
+     "A",
+     "Gece"
+    ],
+    [
+     "B",
+     "Beyaz"
+    ],
+    [
+     "C",
+     "Yatak"
+    ]
+   ],
+   "alt": "Çarşafın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

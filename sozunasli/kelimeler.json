@@ -100,7 +100,15 @@
     "mübadele",
     "árpa",
     "ökör",
-    "tenger"
+    "tenger",
+    "ayran",
+    "karandaş",
+    "şarap",
+    "şurup",
+    "meşrubat",
+    "çekirdek",
+    "çiğdem",
+    "pabuç"
   ],
   "planlandi": [
     {
@@ -619,6 +627,91 @@
       "tur": "carousel",
       "no": "045",
       "not": "27 Aralık 13:00 hikâyesinde duyurulacak: 'Nar Türkçeye hangi dilden geldi? A) Arapça B) Farsça C) Yunanca'. Doğru cevap B (Farsça / Orta Farsça nār, anār; daha gerisi belirsiz). Yılbaşında kapı önünde nar kırma Türkiye'de yaygın, yeni sayılabilecek bir gelenek; eski bir Türk geleneği diye sunma (kapı önünde kırma özellikle Rum ve Ermeni geleneği olarak da anılır). Türkçede ilk kayıt tarihi doğrulanamadı, yazma. Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://kureansiklopedi.com/tr/detay/nar-748913 , https://kaikki.org/dictionary/Turkish/meaning/n/na/nar.html , https://yemek.com/yeni-yila-girerken-nar-kirmak/"
+    },
+    {
+      "kelime": "mendil",
+      "tarih": "2026-12-29",
+      "tur": "carousel",
+      "no": "046"
+    },
+    {
+      "kelime": "kilit",
+      "tarih": "2026-12-30",
+      "tur": "carousel",
+      "no": "047"
+    },
+    {
+      "kelime": "kut",
+      "tarih": "2026-12-31",
+      "tur": "carousel",
+      "no": "048"
+    },
+    {
+      "kelime": "makarna",
+      "tarih": "2027-01-01",
+      "tur": "carousel",
+      "no": "049"
+    },
+    {
+      "kelime": "çarşaf",
+      "tarih": "2027-01-02",
+      "tur": "carousel",
+      "no": "050"
+    },
+    {
+      "kelime": "patlıcan",
+      "tarih": "2027-01-03",
+      "tur": "carousel",
+      "no": "051"
+    },
+    {
+      "kelime": "şerbet",
+      "tarih": "2026-12-28",
+      "tur": "reels",
+      "no": "R44"
+    },
+    {
+      "kelime": "simit",
+      "tarih": "2026-12-29",
+      "tur": "reels",
+      "no": "R45"
+    },
+    {
+      "kelime": "kahkaha",
+      "tarih": "2026-12-30",
+      "tur": "reels",
+      "no": "R46"
+    },
+    {
+      "kelime": "bergamot",
+      "tarih": "2026-12-31",
+      "tur": "reels",
+      "no": "R47"
+    },
+    {
+      "kelime": "bere",
+      "tarih": "2027-01-01",
+      "tur": "reels",
+      "no": "R48"
+    },
+    {
+      "kelime": "dümen",
+      "tarih": "2027-01-02",
+      "tur": "reels",
+      "no": "R49"
+    },
+    {
+      "kelime": "lamba",
+      "tarih": "2027-01-03",
+      "tur": "reels",
+      "no": "R50"
+    },
+    {
+      "kelime": "perde",
+      "tarih": "2027-01-04",
+      "tur": "carousel",
+      "no": "052",
+      "not": "3 Ocak 13:00 hikâyesinde duyurulacak: 'Perde Türkçeye hangi dilden geldi? A) Farsça B) Arapça C) Rumca'. Doğru cevap A (Farsça parda 'perde, örtü, peçe'; Orta Farsça pardag). Türkçede ilk kayıt tarihi doğrulanamadı, yazma. İngilizce purdah bağlantısı doğrulanmadı, kullanma. Carousel'in son karesi bu cevabı vermeli. Kaynaklar: https://kaikki.org/dictionary/Turkish/meaning/p/pe/perde.html , https://en.wiktionary.com/wiki/%D9%BE%D8%B1%D8%AF%D9%87 , https://www.etimolojiturkce.com/kelime/perde/"
     }
   ],
   "havuz": []

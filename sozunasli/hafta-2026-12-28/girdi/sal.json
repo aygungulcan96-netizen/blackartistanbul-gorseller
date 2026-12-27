@@ -1,0 +1,107 @@
+{
+ "id": "sal",
+ "no": "046",
+ "kelime": "mendil",
+ "tur": "isim · el bezi",
+ "eski": "mindīl",
+ "dil1": "ARAPÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Cebimizdeki küçük bez; yolculuğu Roma'dan başlıyor.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "sal_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Arapçadan",
+   "metin": "Arapça <em>mindīl</em>: “peçete, peşkir”.",
+   "not": "Türkçede ilk kayıt 1341 tarihli bir çeviri metinde."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_3",
+   "etiket": "ROMA",
+   "sayfa": "3 / 5",
+   "baslik": "Latince el bezi",
+   "metin": "Daha gerisi Latince <em>mantele</em>: “el bezi, peşkir”.",
+   "not": "Arapçaya Yunanca ve Aramice yoluyla geçtiği düşünülüyor."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_4",
+   "etiket": "BONUS",
+   "sayfa": "4 / 5",
+   "baslik": "Elle başlayan kelime",
+   "metin": "Latince <em>mantele</em>'nin <em>manus</em> “el” ile ilişkili olduğu düşünülür.",
+   "not": "Bir açıklamaya göre: el + silmek."
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, Arapça",
+   "metin": "<em>Mendil</em> Türkçeye Arapça <em>mindīl</em>'den geldi.",
+   "not": "Kumaş mendil mi, kâğıt mendil mi?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Kilit</i>'in Farsça aslı ne demekti?",
+   "secenekler": [
+    [
+     "A",
+     "Anahtar"
+    ],
+    [
+     "B",
+     "Kapı"
+    ],
+    [
+     "C",
+     "Demir"
+    ]
+   ],
+   "alt": "Cevap yarın sabah, yeni gönderide.",
+   "kelime": "kilit"
+  },
+  {
+   "tip": "metin",
+   "ad": "sal_aksam",
+   "etiket": "GÖÇMEN KELİMELER",
+   "sayfa": "",
+   "baslik": "Rusçada kara taş",
+   "metin": "Rusça <em>karandaş</em>: kurşun kalem.<br>Kökü: <em>kara taş</em>.",
+   "not": "Kelime Türk dillerinden Rusçaya geçti; Tatarcada kara taş “grafit” demek. Rusçada 16.–17. yüzyıldan beri kayıtlı.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "sal_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Mendil</i>'in Latince atası ne demekti?",
+   "secenekler": [
+    [
+     "A",
+     "El bezi"
+    ],
+    [
+     "B",
+     "Mektup"
+    ],
+    [
+     "C",
+     "Şal"
+    ]
+   ],
+   "alt": "Mendilin hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}

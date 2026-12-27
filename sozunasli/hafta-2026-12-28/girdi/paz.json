@@ -1,0 +1,107 @@
+{
+ "id": "paz",
+ "no": "051",
+ "kelime": "patlıcan",
+ "tur": "isim · sebze<style>.tur{margin-top:44px}</style><style>.word{font-size:200px;letter-spacing:-3px}</style>",
+ "eski": "bādingān",
+ "dil1": "FARSÇA",
+ "dil2": "TÜRKÇE",
+ "teaser": "Mutfağımızın en sevilen sebzelerinden; adı Hindistan'dan yola çıktı.",
+ "dosyalar": [
+  {
+   "tip": "kapak",
+   "ad": "paz_sabah_1"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_2",
+   "etiket": "KÖKÜ",
+   "sayfa": "2 / 5",
+   "baslik": "Farsça, Arapça",
+   "metin": "Farsça <em>bādingān</em>, Arapça <em>bādincān</em>.",
+   "not": "Türkçeye Arapça yoluyla geldiği de belirtilir."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_3",
+   "etiket": "HİNDİSTAN",
+   "sayfa": "3 / 5",
+   "baslik": "Daha gerisi Sanskritçe",
+   "metin": "Sanskritçe <em>vātiṅgaṇa</em>'ya dayanır.",
+   "not": "Bitki de Hint kökenli."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_4",
+   "etiket": "TÜRKÇEDE",
+   "sayfa": "4 / 5",
+   "baslik": "700 yıllık kayıt",
+   "metin": "Türkçede ilk kayıt <em>Codex Cumanicus</em>, 1303.",
+   "not": "Kumanca bir sözlük-derleme."
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_sabah_5",
+   "etiket": "DÜNKÜ SORUNUN CEVABI",
+   "sayfa": "5 / 5",
+   "baslik": "Cevap: A, Hindistan",
+   "metin": "<em>Patlıcan</em>'ın adının izi Sanskritçeye gidiyor.",
+   "not": "Yarın yeni hafta, yeni kelimeler. Takipte kal.",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_ogle_hikaye",
+   "etiket": "YARININ KELİMESİ",
+   "soru": "<i>Perde</i> Türkçeye hangi dilden geldi?",
+   "secenekler": [
+    [
+     "A",
+     "Farsça"
+    ],
+    [
+     "B",
+     "Arapça"
+    ],
+    [
+     "C",
+     "Rumca"
+    ]
+   ],
+   "alt": "Cevap pazartesi sabahı, yeni gönderide.",
+   "kelime": "perde"
+  },
+  {
+   "tip": "metin",
+   "ad": "paz_aksam",
+   "etiket": "HAFTANIN ÖZETİ",
+   "sayfa": "28 ARALIK – 3 OCAK",
+   "baslik": "Bu haftanın 14 kelimesi",
+   "metin": "<div style=\"display:grid;grid-template-columns:1fr 1fr;column-gap:40px;font-size:34px;line-height:1.55\"><div><em>nar</em> Farsça<br><em>mendil</em> Arapça<br><em>kilit</em> Farsça<br><em>kut</em> Eski Türkçe<br><em>makarna</em> İtalyanca<br><em>çarşaf</em> Farsça<br><em>patlıcan</em> Farsça</div><div><em>şerbet</em> Arapça<br><em>simit</em> Arapça<br><em>kahkaha</em> Arapça<br><em>bergamot</em> Türkçe<br><em>bere</em> Fransızca<br><em>dümen</em> Venedikçe<br><em>lamba</em> Yunanca</div></div>",
+   "not": "Hangisi seni en çok şaşırttı?",
+   "sag": "KAYDET ✦"
+  },
+  {
+   "tip": "story",
+   "ad": "paz_aksam_hikaye",
+   "etiket": "BUGÜN ÖĞRENDİK",
+   "soru": "<i>Patlıcan</i>'ın Türkçedeki ilk kaydı hangi eserde?",
+   "secenekler": [
+    [
+     "A",
+     "Codex Cumanicus"
+    ],
+    [
+     "B",
+     "Kutadgu Bilig"
+    ],
+    [
+     "C",
+     "Dede Korkut"
+    ]
+   ],
+   "alt": "Patlıcanın hikâyesi profilde ↑",
+   "dogru": "A"
+  }
+ ]
+}
